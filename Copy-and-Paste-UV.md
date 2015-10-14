@@ -36,6 +36,7 @@ This add-on's features are as follows.
 * Copy/Paste UV Coordinates (between UVMaps)
 * Flip/Rotate UVs
 * Transfer UV
+* Texture Projection
 
 ## Tutorials
 
@@ -109,6 +110,30 @@ This add-on's features are as follows.
 * Transfer UV for unhidden only
 
 [![](http://img.youtube.com/vi/WPtzYej6n0Y/0.jpg)](https://www.youtube.com/watch?v=WPtzYej6n0Y)
+
+### Texture Projection
+
+1. Press key **U**
+2. Click **Texture Projection** - **Start Texture Projection**
+3. Select faces which will be projected
+4. Press key **N** to show properties
+5. Select **Image** which will project to face
+6. *(optional)* You can change texture render state.
+7. Click **Texture Projection** - **Project Texture**
+8. Click **Texture Projection** - **Stop Texture Projection**
+
+[![](http://img.youtube.com/vi/ZboN3c-Gfns/0.jpg)](https://www.youtube.com/watch?v=ZboN3c-Gfns)
+
+### Shortcut keys
+
+|Key|Operation|
+|---|---|
+|Ctrl + Alt + S|Start texture projection|
+|Ctrl + Alt + T|Stop texture projection|
+|Ctrl + Alt + UP|Increase magnitude of texture rendering region|
+|Ctrl + Alt + DOWN|Decrease magnitude of texture rendering region|
+|Ctrl + Alt + P|Project texture|
+
 
 ## Related Links
 

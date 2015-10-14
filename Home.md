@@ -52,6 +52,7 @@ See the link below for further details.
 ## Change Log
 |Version|Release Date|Change Log|
 |---|---|---|
+|4.0|XXXX.X.XX|[1] Rename this add-on<br>[2] **Add feature**<br> - Texture Projection|
 |3.2|2015.6.20|Improve feature<br> - Transfer UV<br>(1) Copy/Paste to multiple meshes<br>(2) Partially copy/paste UV|
 |3.1|2015.6.17|Improve feature<br> - Transfer UV<br>(1) Improve algorithm|
 |3.0|2015.6.15|[1] **Add feature**<br> - Flip/Rotate UVs<br> - Transfer UV<br>[2] Optimization/Refactoring<br>[3] Fixed bugs|

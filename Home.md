@@ -1,6 +1,7 @@
 # Blender Add-on "Magic UV"
 
-This is a blender add-on "Magic UV". (Someone know this add-on as **"Copy and Paste UV"**)  
+This is a blender add-on "Magic UV".  
+(Someone may know this add-on as **"Copy and Paste UV"**)  
 This tool has many useful feature about UV editing.
 
 **Stable version is included on Blender.**

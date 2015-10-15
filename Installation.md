@@ -6,7 +6,7 @@ https://github.com/nutti/Copy-And-Paste-UV/wiki
 
 2) Unzip it.
 
-3) Copy add-on source to your add-on's folder.
+3) Copy add-on source into your add-on's folder.
 
 Sources are different depending on the version.
 

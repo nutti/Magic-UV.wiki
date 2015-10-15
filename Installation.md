@@ -1,8 +1,8 @@
 1) Download zip archive from below links.
 
 https://github.com/nutti/Copy-And-Paste-UV/releases  
-or
-https://github.com/nutti/Copy-And-Paste-UV/wiki  
+or  
+https://github.com/nutti/Copy-And-Paste-UV/wiki
 
 2) Unzip it.
 

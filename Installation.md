@@ -1,8 +1,8 @@
 1) Download zip archive from below links.
 
-https://github.com/nutti/Copy-And-Paste-UV/releases
+https://github.com/nutti/Copy-And-Paste-UV/releases  
 or
-https://github.com/nutti/Copy-And-Paste-UV/wiki
+https://github.com/nutti/Copy-And-Paste-UV/wiki  
 
 2) Unzip it.
 
@@ -13,7 +13,7 @@ Sources are different depending on the version.
 |Version|Sources|
 |---|---|
 |4.0|uv_magic_uv|
-|2.2 - 3.2| |uv_copy_and_paste_uv|
+|2.2 - 3.2|uv_copy_and_paste_uv|
 |1.0 - 2.2|uv_copy_and_paste_uv.py|
 
 4) Enable add-on

@@ -1,9 +1,2 @@
-# Texture Projection
-
-|Key|Operation|
-|---|---|
-|Ctrl + Alt + S|Start texture projection|
-|Ctrl + Alt + T|Stop texture projection|
-|Ctrl + Alt + UP|Increase magnitude of texture rendering region|
-|Ctrl + Alt + DOWN|Decrease magnitude of texture rendering region|
-|Ctrl + Alt + P|Project texture|
+No shortcut key is assigned for this add-on.  
+If you want assign shortcut key, you should assign key manually.

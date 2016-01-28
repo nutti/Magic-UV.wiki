@@ -1,6 +1,6 @@
 1) Download zip archive from below links.
 
-https://github.com/nutti/Magic-UV/releases
+https://github.com/nutti/Magic-UV/releases  
 or  
 https://github.com/nutti/Magic-UV/wiki
 

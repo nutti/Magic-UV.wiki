@@ -24,6 +24,8 @@
 
 # Copy/Paste UV Coordinates (by selection sequence)
 
+[![](http://img.youtube.com/vi/K4DToZHc768/0.jpg)](https://www.youtube.com/watch?v=K4DToZHc768)
+
 ## Default
 
 1. Select faces which UV will be copied  
@@ -35,8 +37,6 @@
 5. Press key **U**
 6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > **[Default]**
 7. *(optional)* You can flip or rotate UV from toolshelf option
-
-[![](http://img.youtube.com/vi/K4DToZHc768/0.jpg)](https://www.youtube.com/watch?v=K4DToZHc768)
 
 ## Between specified UV maps
 
@@ -52,14 +52,18 @@
 
 # Flip/Rotate UVs
 
+[![](http://img.youtube.com/vi/qp2Kn1fN96Q/0.jpg)](https://www.youtube.com/watch?v=qp2Kn1fN96Q)
+
 1. Select faces which UV will be flipped/rotated.
 2. Press key **U**
 3. Click **Flip/Rotate UV**
 4. You can flip or rotate UV from toolshelf option
 
-[![](http://img.youtube.com/vi/qp2Kn1fN96Q/0.jpg)](https://www.youtube.com/watch?v=qp2Kn1fN96Q)
-
 # Transfer UV
+
+[![](http://img.youtube.com/vi/rbP0hExl3Zc/0.jpg)](https://www.youtube.com/watch?v=rbP0hExl3Zc)  
+[![](http://img.youtube.com/vi/p1W6jugsyZw/0.jpg)](https://www.youtube.com/watch?v=p1W6jugsyZw)  
+[![](http://img.youtube.com/vi/LicrCKTV5kM/0.jpg)](https://www.youtube.com/watch?v=LicrCKTV5kM)  
 
 1. Select face which UV will be copied  
 (You can select more than two faces)
@@ -72,10 +76,6 @@
 5. Press key **U**
 6. Click **Transfer UV** > **Transfer UV Paste**
 7. (*optional*) You can control precision or strategy from toolshelf option when UVs are transfered incorrectly.
-
-[![](http://img.youtube.com/vi/rbP0hExl3Zc/0.jpg)](https://www.youtube.com/watch?v=rbP0hExl3Zc)  
-[![](http://img.youtube.com/vi/p1W6jugsyZw/0.jpg)](https://www.youtube.com/watch?v=p1W6jugsyZw)  
-[![](http://img.youtube.com/vi/LicrCKTV5kM/0.jpg)](https://www.youtube.com/watch?v=LicrCKTV5kM)  
 
 ## Transfer UV to multiple meshes
 

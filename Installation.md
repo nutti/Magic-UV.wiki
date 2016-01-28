@@ -1,8 +1,8 @@
 1) Download zip archive from below links.
 
-https://github.com/nutti/Copy-And-Paste-UV/releases  
+https://github.com/nutti/Magic-UV/releases
 or  
-https://github.com/nutti/Copy-And-Paste-UV/wiki
+https://github.com/nutti/Magic-UV/wiki
 
 2) Unzip it.
 

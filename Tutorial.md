@@ -1,37 +1,53 @@
 # Copy/Paste UV Coordinates
 
-1. Select face which UV will be copied
-2. Press key **U**
-3. Click **Copy UV**
-4. Select face which UV will be pasted
-5. Press key **U**
-6. Click **Paste UV**
-7. *(optional)* You can flip or rotate UV from toolshelf option
-
 [![](http://img.youtube.com/vi/Iy1RI6KNZ_M/0.jpg)](https://www.youtube.com/watch?v=Iy1RI6KNZ_M)
 
+## Default
+
+1. Select face which UV will be copied
+2. Press key **U**
+3. Click **Copy/Paste UV** > **Copy UV** > **[Default]**
+4. Select face which UV will be pasted
+5. Press key **U**
+6. Click **Copy/Paste UV** > **Paste UV** > **[Default]**
+7. *(optional)* You can flip or rotate UV from tool-shelf option
+
+## Between specified UV maps
+
+1. Select faces which UV will be copied
+2. Press key **U**
+3. Click **Copy/Paste UV** > **Copy UV** > (UV map you want to copied)
+4. Select faces which UV will be pasted
+5. Press key **U**
+6. Click **Copy/Paste UV** > **Paste UV** > (UV map you want to pasted)
+7. *(optional)* You can flip or rotate UV from tool-shelf option
+
 # Copy/Paste UV Coordinates (by selection sequence)
+
+## Default
 
 1. Select faces which UV will be copied  
 (You can select more than two faces)
 2. Press key **U**
-3. Click **Copy UV (Selection Sequence)**
+3. Click **Copy/Paste UV** > **Copy UV (Selection Sequence)** > **[Default]**
 4. Select faces which UV will be pasted  
 (You **MUST** select same number of face to be copied)
 5. Press key **U**
-6. Click **Paste UV (Selection Sequence)**
+6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > **[Default]**
 7. *(optional)* You can flip or rotate UV from toolshelf option
 
 [![](http://img.youtube.com/vi/K4DToZHc768/0.jpg)](https://www.youtube.com/watch?v=K4DToZHc768)
 
-# Copy/Paste UV Coordinates (between UVMaps)
+## Between specified UV maps
 
-1. Select faces which UV will be copied
+1. Select faces which UV will be copied  
+(You can select more than two faces)
 2. Press key **U**
-3. Click **Copy UV Map** - (UV map you want to copied)
-4. Select faces which UV will be pasted
+3. Click **Copy/Paste UV** > **Copy UV (Selection Sequence)** > (UV map you want to copied)
+4. Select faces which UV will be pasted  
+(You **MUST** select same number of face to be copied)
 5. Press key **U**
-6. Click **Paste UV (Selection Sequence)** - (UV map you want to pasted)
+6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > (UV map you want to copied)
 7. *(optional)* You can flip or rotate UV from toolshelf option
 
 # Flip/Rotate UVs
@@ -48,36 +64,43 @@
 1. Select face which UV will be copied  
 (You can select more than two faces)
 2. Press key **U**
-3. Click **Transfer UV Copy**
+3. Click **Transfer UV** > **Transfer UV Copy**
 4. Select face which UV will be pasted  
 (You **MUST** select same number of face to be copied)
   * You can select faces throughout more than 2 meshes.
   * If you have faces you don't want to copy/paste, hide them.
 5. Press key **U**
-6. Click **Transfer UV Paste**
+6. Click **Transfer UV** > **Transfer UV Paste**
 7. (*optional*) You can control precision or strategy from toolshelf option when UVs are transfered incorrectly.
 
 [![](http://img.youtube.com/vi/rbP0hExl3Zc/0.jpg)](https://www.youtube.com/watch?v=rbP0hExl3Zc)  
 [![](http://img.youtube.com/vi/p1W6jugsyZw/0.jpg)](https://www.youtube.com/watch?v=p1W6jugsyZw)  
 [![](http://img.youtube.com/vi/LicrCKTV5kM/0.jpg)](https://www.youtube.com/watch?v=LicrCKTV5kM)  
 
-* Transfer UV to multiple meshes
+## Transfer UV to multiple meshes
 
 [![](http://img.youtube.com/vi/ddq1J_y1RMc/0.jpg)](https://www.youtube.com/watch?v=ddq1J_y1RMc)  
 
-* Transfer UV for unhidden only
+## Transfer UV for unhidden only
 
 [![](http://img.youtube.com/vi/WPtzYej6n0Y/0.jpg)](https://www.youtube.com/watch?v=WPtzYej6n0Y)
 
-# Texture Projection
+# Texture Lock
 
-1. Press key **U**
-2. Click **Texture Projection** - **Start Texture Projection**
-3. Select faces which will be projected
-4. Press key **N** to show properties
-5. Select **Image** which will project to face
-6. *(optional)* You can change texture render state.
-7. Click **Texture Projection** - **Project Texture**
-8. Click **Texture Projection** - **Stop Texture Projection**
+## Default
 
-[![](http://img.youtube.com/vi/ZboN3c-Gfns/0.jpg)](https://www.youtube.com/watch?v=ZboN3c-Gfns)
+1. Select face which you want to lock texture
+2. Press key **U**
+3. Click **Texture Lock** > **Texture Lock Start**
+4. Translate/Scale/Rotate face
+5. Press key **U**
+6. Click **Texture Lock** > **Texture Lock Stop**
+
+## Interactive mode
+
+1. Select face which you want to lock texture
+2. Press key **U**
+3. Click **Texture Lock** > **Texture Lock Start**
+4. Translate/Scale/Rotate face
+5. Press key **U**
+6. Click **Texture Lock** > **Texture Lock Stop**

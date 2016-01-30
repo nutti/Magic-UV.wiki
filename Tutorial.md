@@ -89,6 +89,8 @@
 
 ## Default
 
+[![](http://img.youtube.com/vi/NGdUDqGOpV4/0.jpg)](https://www.youtube.com/watch?v=NGdUDqGOpV4)
+
 1. Select face which you want to lock texture
 2. Press key **U**
 3. Click **Texture Lock** > **Texture Lock Start**
@@ -97,6 +99,8 @@
 6. Click **Texture Lock** > **Texture Lock Stop**
 
 ## Interactive mode
+
+[![](http://img.youtube.com/vi/KlPmHCWP-Gk/0.jpg)](https://www.youtube.com/watch?v=KlPmHCWP-Gk)
 
 1. Select face which you want to lock texture
 2. Press key **U**

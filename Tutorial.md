@@ -1,6 +1,6 @@
 # Copy/Paste UV Coordinates
 
-[![](http://img.youtube.com/vi/Iy1RI6KNZ_M/0.jpg)](https://www.youtube.com/watch?v=Iy1RI6KNZ_M)
+[![](http://img.youtube.com/vi/YB2ykesaKi8/0.jpg)](https://www.youtube.com/watch?v=YB2ykesaKi8)
 
 ## Default
 
@@ -24,7 +24,7 @@
 
 # Copy/Paste UV Coordinates (by selection sequence)
 
-[![](http://img.youtube.com/vi/K4DToZHc768/0.jpg)](https://www.youtube.com/watch?v=K4DToZHc768)
+[![](http://img.youtube.com/vi/8XtxBE7i8NA/0.jpg)](https://www.youtube.com/watch?v=8XtxBE7i8NA)
 
 ## Default
 

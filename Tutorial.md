@@ -1,3 +1,9 @@
+# Older Version
+
+|Version|Link|
+|---|---|
+|3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
+
 # Copy/Paste UV Coordinates
 
 [![](http://img.youtube.com/vi/YB2ykesaKi8/0.jpg)](https://www.youtube.com/watch?v=YB2ykesaKi8)

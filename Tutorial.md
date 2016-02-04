@@ -114,3 +114,12 @@
 4. Translate/Scale/Rotate face
 5. Press key **U**
 6. Click **Texture Lock** > **Texture Lock Stop**
+
+# Manipulate UV with Bouding Box in UV Editor
+
+[![](http://img.youtube.com/vi/6PgKoNmn0Jo/0.jpg)](https://www.youtube.com/watch?v=6PgKoNmn0Jo)
+
+1. Enable **Enable feature: UV Bouding Box** from add-on preference
+2. Press **Display UV Bounding Box** on property window in UV/Image Editor
+3. Manipulate UV by Bounding Box (Manipulation follows the Photoshop/Gimp Bounding Box rules)
+4. Press **Hide UV Bounding Box** to stop manipulation

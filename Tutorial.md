@@ -107,6 +107,7 @@
 ## Interactive mode
 
 [![](http://img.youtube.com/vi/KlPmHCWP-Gk/0.jpg)](https://www.youtube.com/watch?v=KlPmHCWP-Gk)
+[![](http://img.youtube.com/vi/-OaxurP8oH8/0.jpg)](https://www.youtube.com/watch?v=-OaxurP8oH8)
 
 1. Select face which you want to lock texture
 2. Press key **U**

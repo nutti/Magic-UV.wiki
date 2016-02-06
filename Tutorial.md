@@ -127,6 +127,8 @@
 
 # Project Texture along the Face
 
+[![](http://img.youtube.com/vi/ysjgA65aD94/0.jpg)](https://www.youtube.com/watch?v=ysjgA65aD94)
+
 1. Select face which you want to reference
 2. Press key **U**
 3. Click **Project texture along the face** > **Set**

@@ -125,7 +125,7 @@
 3. Manipulate UV by Bounding Box (Manipulation follows the Photoshop/Gimp Bounding Box rules)
 4. Press **Hide UV Bounding Box** to stop manipulation
 
-# Project texture along the face
+# Project Texture along the Face
 
 1. Select face which you want to reference
 2. Press key **U**

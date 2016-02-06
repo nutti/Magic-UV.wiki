@@ -124,3 +124,12 @@
 2. Press **Display UV Bounding Box** on property window in UV/Image Editor
 3. Manipulate UV by Bounding Box (Manipulation follows the Photoshop/Gimp Bounding Box rules)
 4. Press **Hide UV Bounding Box** to stop manipulation
+
+# Project texture along the face
+
+1. Select face which you want to reference
+2. Press key **U**
+3. Click **Project texture along the face** > **Set**
+4. Select faces which you want to project
+5. Press key **U**
+6. Click **Project texture along the face** > **Project**

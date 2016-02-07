@@ -3,7 +3,7 @@
 [Stable version]
 https://github.com/nutti/Magic-UV/releases  
 or  
-[Unstable (alpha, bate, rc...) version]
+[Unstable (alpha, bate, rc...) version]  
 https://github.com/nutti/Magic-UV/archive/develop.zip
 
 2) Unzip it.

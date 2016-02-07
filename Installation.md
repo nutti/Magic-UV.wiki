@@ -1,9 +1,9 @@
 1) Download zip archive from below links.
 
-[Stable version]  
+[Stable version(<=3.2)]  
 https://github.com/nutti/Magic-UV/releases  
 or  
-[Unstable (alpha, bate, rc...) version]  
+[Unstable version (v4.0-alpha)]  
 https://github.com/nutti/Magic-UV/archive/develop.zip
 
 2) Unzip it.

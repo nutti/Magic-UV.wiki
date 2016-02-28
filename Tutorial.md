@@ -125,13 +125,12 @@
 3. Manipulate UV by Bounding Box (Manipulation follows the Photoshop/Gimp Bounding Box rules)
 4. Press **Hide UV Bounding Box** to stop manipulation
 
-# Project Texture along the Face
+# Move UV from 3D View
 
-[![](http://img.youtube.com/vi/ysjgA65aD94/0.jpg)](https://www.youtube.com/watch?v=ysjgA65aD94)
+[![](http://img.youtube.com/vi/l9j6cT5R51Q/0.jpg)](https://www.youtube.com/watch?v=l9j6cT5R51Q)
 
-1. Select face which you want to reference
-2. Press key **U**
-3. Click **Project texture along the face** > **Set**
-4. Select faces which you want to project
-5. Press key **U**
-6. Click **Project texture along the face** > **Project**
+1. Press key **U**
+2. Click **Move the UV from 3D View**
+3. Press **mouse left button** to start
+4. Move UV by moving mouse
+5. Press **mouse left button** to stop / Press **mouse right button** to cancel

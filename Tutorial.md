@@ -134,3 +134,15 @@
 3. Press **mouse left button** to start
 4. Move UV by moving mouse
 5. Press **mouse left button** to stop / Press **mouse right button** to cancel
+
+# Texture Projection
+
+[![](http://img.youtube.com/vi/iQKsTiOoWTY/0.jpg)](https://www.youtube.com/watch?v=iQKsTiOoWTY)
+
+1. Enable **Enable feature: Texture Projection** from add-on preference
+2. Select faces which will be projected
+3. Press **Start** on property of **Texture Projection** in View3D to start
+4. Select Image which will be projected to faces
+5. (optional) You can change texture magnitude and transparency
+6. Press **Project** to project texture to selected faces
+7. Press **Start** to stop

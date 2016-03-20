@@ -146,3 +146,10 @@
 5. (optional) You can change texture magnitude and transparency
 6. Press **Project** to project texture to selected faces
 7. Press **Start** to stop
+
+# Pack UV
+
+[![](http://img.youtube.com/vi/9gEK6hYdMFs/0.jpg)](https://www.youtube.com/watch?v=9gEK6hYdMFs)
+
+1. Select faces whose UVs will be packed
+2. Press **UVs** > **Pack UV** in UV/Image Editor to start packing

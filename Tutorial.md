@@ -122,7 +122,7 @@
 6. Press **Project** to project texture to selected faces
 7. Press **Start** to stop
 
-# Pack UV
+# Pack UV (with same UV island packing)
 
 [![](http://img.youtube.com/vi/9gEK6hYdMFs/0.jpg)](https://www.youtube.com/watch?v=9gEK6hYdMFs)
 

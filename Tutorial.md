@@ -56,7 +56,7 @@
 6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > (UV map you want to be pasted)
 7. *(optional)* You can flip or rotate UV from toolshelf option
 
-# Copy/Paste UV Coordinates (Among same topology objects)
+# Copy/Paste UV Coordinates (Among same objects)
 
 [![](http://img.youtube.com/vi/mLzkQsiv3qA/0.jpg)](https://www.youtube.com/watch?v=mLzkQsiv3qA)
 

@@ -62,9 +62,9 @@
 
 1. Select object whose UV coordinates will be copied
 2. Click **Object** > **Copy/Paste UV** > **Copy UV** > (UV map you want to be copied)
-3. Select object whose UV coordinates will be pasted
+3. Select object whose UV coordinates will be pasted  
 (You can select more than 2 objects)
-4. Click **Object** > **Copy/Paste UV** > **Paste UV** > (UV map you want to be pasted)
+4. Click **Object** > **Copy/Paste UV** > **Paste UV** > (UV map you want to be pasted)  
 (If object does not have UV map, default UV map is selected)
 
 # Flip/Rotate UVs

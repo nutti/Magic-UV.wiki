@@ -49,12 +49,21 @@
 1. Select faces which UV will be copied  
 (You can select more than two faces)
 2. Press key **U**
-3. Click **Copy/Paste UV** > **Copy UV (Selection Sequence)** > (UV map you want to copied)
+3. Click **Copy/Paste UV** > **Copy UV (Selection Sequence)** > (UV map you want to be copied)
 4. Select faces which UV will be pasted  
 (You **MUST** select same number of face to be copied)
 5. Press key **U**
-6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > (UV map you want to copied)
+6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > (UV map you want to be pasted)
 7. *(optional)* You can flip or rotate UV from toolshelf option
+
+## Among same topology objects
+
+1. Select object whose UV coordinates will be copied
+2. Click **Object** > **Copy/Paste UV** > **Copy UV** > (UV map you want to be copied)
+3. Select object whose UV coordinates will be pasted
+(You can select more than 2 objects)
+4. Click **Object** > **Copy/Paste UV** > **Paste UV** > (UV map you want to be pasted)
+(If object does not have UV map, default UV map is selected)
 
 # Flip/Rotate UVs
 

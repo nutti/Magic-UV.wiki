@@ -139,3 +139,30 @@
 
 1. Select faces whose UVs will be packed
 2. Press **UVs** > **Pack UV** in UV/Image Editor to start packing
+
+# Texture Lock
+
+This is same feature as "Preserve UVs" on 3dsmax.  
+You can preserve UVs when you edit mesh.
+
+## Default
+
+[![](http://img.youtube.com/vi/DSoeIm4eP7Y/0.jpg)](https://www.youtube.com/watch?v=DSoeIm4eP7Y)
+
+1. Select vertices/edges/faces which you want to preserve UV
+2. Press key **U**
+3. Click **Texture Lock** > **Start**
+4. Transform vertices/edges/faces
+5. Press key **U**
+6. Click **Texture Lock** > **Stop**
+
+## Interactive mode
+
+[![](http://img.youtube.com/vi/id4Satyi6c4/0.jpg)](https://www.youtube.com/watch?v=id4Satyi6c4)
+
+1. Select vertices/edges/faces which you want to preserve UV
+2. Press key **U**
+3. Click **Texture Lock** > **Texture Lock Start (Interactive mode)**
+4. Transform vertices/edges/faces
+5. Press key **U**
+6. Click **Texture Lock** > **Texture Lock Stop (Interactive mode)**

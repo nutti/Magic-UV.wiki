@@ -7,6 +7,10 @@
 
 # Copy/Paste UV Coordinates
 
+*Location: 3D View on Edit Mode*
+
+Copy/Paste UV among same/different object's faces.
+
 [![](http://img.youtube.com/vi/YB2ykesaKi8/0.jpg)](https://www.youtube.com/watch?v=YB2ykesaKi8)
 
 ## Default
@@ -30,6 +34,11 @@
 7. *(optional)* You can flip or rotate UV from tool-shelf option
 
 # Copy/Paste UV Coordinates (by selection sequence)
+
+*Location: 3D View on Edit Mode*
+
+Copy/Paste UV among same/different object's faces.  
+Sequence of copy/paste depends on sequence of face selection.
 
 [![](http://img.youtube.com/vi/8XtxBE7i8NA/0.jpg)](https://www.youtube.com/watch?v=8XtxBE7i8NA)
 
@@ -59,6 +68,11 @@
 
 # Copy/Paste UV Coordinates (Among same objects)
 
+*Location: 3D View on Object Mode*
+
+Copy/Paste UV among objects.  
+Objects must be same topology.
+
 [![](http://img.youtube.com/vi/mLzkQsiv3qA/0.jpg)](https://www.youtube.com/watch?v=mLzkQsiv3qA)
 
 1. Select object whose UV coordinates will be copied
@@ -70,6 +84,10 @@
 
 # Flip/Rotate UVs
 
+*Location: 3D View on Edit Mode*
+
+Flip or rotate UV.
+
 [![](http://img.youtube.com/vi/qp2Kn1fN96Q/0.jpg)](https://www.youtube.com/watch?v=qp2Kn1fN96Q)
 
 1. Select faces which UV will be flipped/rotated.
@@ -78,6 +96,10 @@
 4. You can flip or rotate UV from toolshelf option
 
 # Transfer UV
+
+*Location: 3D View on Edit Mode*
+
+Copy/Paste UV among objects with same topology.
 
 [![](http://img.youtube.com/vi/rbP0hExl3Zc/0.jpg)](https://www.youtube.com/watch?v=rbP0hExl3Zc)  
 [![](http://img.youtube.com/vi/p1W6jugsyZw/0.jpg)](https://www.youtube.com/watch?v=p1W6jugsyZw)  
@@ -103,7 +125,11 @@
 
 [![](http://img.youtube.com/vi/WPtzYej6n0Y/0.jpg)](https://www.youtube.com/watch?v=WPtzYej6n0Y)
 
-# Manipulate UV with Bouding Box in UV Editor
+# Manipulate UV with Bounding Box in UV Editor
+
+*Location: Image Editor on Edit Mode*
+
+UV editing with Bounding Box in Image/UV Editor which likes Photoshop/GIMP's Bounding Box transformation.
 
 [![](http://img.youtube.com/vi/6PgKoNmn0Jo/0.jpg)](https://www.youtube.com/watch?v=6PgKoNmn0Jo)
 
@@ -114,6 +140,12 @@
 
 # Move UV from 3D View
 
+*Location: 3D View on Edit Mode*
+
+Move UV with mouse in 3D View.  
+This feature is based on below add-on.  
+[ADDON: Move the UV from the 3D view](https://blenderartists.org/forum/showthread.php?256424-ADDON-Move-the-UV-from-the-3D-view)
+
 [![](http://img.youtube.com/vi/l9j6cT5R51Q/0.jpg)](https://www.youtube.com/watch?v=l9j6cT5R51Q)
 
 1. Press key **U**
@@ -123,6 +155,10 @@
 5. Press **mouse left button** to stop / Press **mouse right button** to cancel
 
 # Texture Projection
+
+*Location: 3D View on Edit Mode*
+
+Project texture to mesh in View3D mode.
 
 [![](http://img.youtube.com/vi/iQKsTiOoWTY/0.jpg)](https://www.youtube.com/watch?v=iQKsTiOoWTY)
 
@@ -136,6 +172,10 @@
 
 # Pack UV (with same UV island packing)
 
+*Location: Image Editor on Edit Mode*
+
+Integrate same island's shape when Island Packing is done.
+
 [![](http://img.youtube.com/vi/9gEK6hYdMFs/0.jpg)](https://www.youtube.com/watch?v=9gEK6hYdMFs)
 
 1. Select faces whose UVs will be packed
@@ -143,8 +183,10 @@
 
 # Texture Lock
 
+*Location: 3D View on Edit Mode*
+
 This is same feature as "Preserve UVs" on 3dsmax.  
-You can preserve UVs when you edit mesh.
+Preserve UVs when you edit mesh.
 
 ## Default
 
@@ -170,6 +212,12 @@ You can preserve UVs when you edit mesh.
 
 # Mirror UV
 
+Copy/Paste UV mirrored.  
+This feature is based on below add-on.  
+[Addon: Copy UVs from Mirror](http://blenderaddonlist.blogspot.jp/2015/05/addon-copy-uvs-from-mirror.html)
+
+*Location: 3D View on Edit Mode*
+
 [![](http://img.youtube.com/vi/SpgoLsnbc-I/0.jpg)](https://www.youtube.com/watch?v=SpgoLsnbc-I)
 
 1. faces which you want to mirror UV
@@ -177,6 +225,12 @@ You can preserve UVs when you edit mesh.
 3. Click **Mirror UV**
 
 # World Scale UV
+
+*Location: 3D View on Edit Mode*
+
+Scale UVs along with mesh size.  
+This feature is based on below add-on.  
+[[Addon] World Scale UV](https://blenderartists.org/forum/showthread.php?275652-Addon-World-Scale-UV)
 
 [![](http://img.youtube.com/vi/S876GhnIddU/0.jpg)](https://www.youtube.com/watch?v=S876GhnIddU)
 
@@ -188,6 +242,11 @@ You can preserve UVs when you edit mesh.
 6. Execute **World Scale UV** > **Apply**
 
 # Unwrap Constraint
+
+*Location: 3D View on Edit Mode*
+
+Keep U or V coordinate when you unwrap UV.  
+It is similar to Maya's Unfold Constraints.
 
 [![](http://img.youtube.com/vi/aI6Bt2KEfF8/0.jpg)](https://www.youtube.com/watch?v=aI6Bt2KEfF8)
 

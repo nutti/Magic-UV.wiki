@@ -212,11 +212,11 @@ Preserve UVs when you edit mesh.
 
 # Mirror UV
 
+*Location: 3D View on Edit Mode*
+
 Copy/Paste UV mirrored.  
 This feature is based on below add-on.  
 [Addon: Copy UVs from Mirror](http://blenderaddonlist.blogspot.jp/2015/05/addon-copy-uvs-from-mirror.html)
-
-*Location: 3D View on Edit Mode*
 
 [![](http://img.youtube.com/vi/SpgoLsnbc-I/0.jpg)](https://www.youtube.com/watch?v=SpgoLsnbc-I)
 

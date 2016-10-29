@@ -2,6 +2,7 @@
 
 |Version|Link|
 |---|---|
+|4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|
 |3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
 
 # Copy/Paste UV Coordinates
@@ -166,3 +167,30 @@ You can preserve UVs when you edit mesh.
 4. Transform vertices/edges/faces
 5. Press key **U**
 6. Click **Texture Lock** > **Texture Lock Stop (Interactive mode)**
+
+# Mirror UV
+
+[![](http://img.youtube.com/vi/SpgoLsnbc-I/0.jpg)](https://www.youtube.com/watch?v=SpgoLsnbc-I)
+
+1. faces which you want to mirror UV
+2. Press key **U**
+3. Click **Mirror UV**
+
+# World Scale UV
+
+[![](http://img.youtube.com/vi/S876GhnIddU/0.jpg)](https://www.youtube.com/watch?v=S876GhnIddU)
+
+1. Select face whose scale will be measured.
+2. Press **U** key.
+3. Execute **World Scale UV** > **Measure**
+4. Select face which will apply world scale UV.
+5. Press **U** key.
+6. Execute **World Scale UV** > **Apply**
+
+# Unwrap Constraint
+
+[![](http://img.youtube.com/vi/aI6Bt2KEfF8/0.jpg)](https://www.youtube.com/watch?v=aI6Bt2KEfF8)
+
+1. faces which you want to unwrap
+2. Press key **U**
+3. Click **Unwrap Constraint**

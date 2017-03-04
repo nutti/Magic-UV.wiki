@@ -2,12 +2,13 @@
 
 |Version|Link|
 |---|---|
+|4.1|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/16fe94b91fb032607f66562117168f753d79a855)|
 |4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|
 |3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
 
 # Copy/Paste UV Coordinates
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Copy/Paste UV among same/different object's faces.
 
@@ -35,7 +36,7 @@ Copy/Paste UV among same/different object's faces.
 
 # Copy/Paste UV Coordinates (by selection sequence)
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Copy/Paste UV among same/different object's faces.  
 Sequence of copy/paste depends on sequence of face selection.
@@ -68,7 +69,7 @@ Sequence of copy/paste depends on sequence of face selection.
 
 # Copy/Paste UV Coordinates (Among same objects)
 
-*Location: 3D View on Object Mode*
+*Location: 3D View in Object Mode*
 
 Copy/Paste UV among objects.  
 Objects must be same topology.
@@ -84,7 +85,7 @@ Objects must be same topology.
 
 # Flip/Rotate UVs
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Flip or rotate UV.
 
@@ -97,7 +98,7 @@ Flip or rotate UV.
 
 # Transfer UV
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Copy/Paste UV among objects with same topology.
 
@@ -127,7 +128,7 @@ Copy/Paste UV among objects with same topology.
 
 # Manipulate UV with Bounding Box in UV Editor
 
-*Location: Image Editor on Edit Mode*
+*Location: Image Editor in Edit Mode*
 
 UV editing with Bounding Box in Image/UV Editor which likes Photoshop/GIMP's Bounding Box transformation.
 
@@ -140,7 +141,7 @@ UV editing with Bounding Box in Image/UV Editor which likes Photoshop/GIMP's Bou
 
 # Move UV from 3D View
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Move UV with mouse in 3D View.  
 This feature is based on below add-on.  
@@ -156,7 +157,7 @@ This feature is based on below add-on.
 
 # Texture Projection
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Project texture to mesh in View3D mode.
 
@@ -172,7 +173,7 @@ Project texture to mesh in View3D mode.
 
 # Pack UV (with same UV island packing)
 
-*Location: Image Editor on Edit Mode*
+*Location: Image Editor in Edit Mode*
 
 Integrate same island's shape when Island Packing is done.
 
@@ -183,7 +184,7 @@ Integrate same island's shape when Island Packing is done.
 
 # Texture Lock
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 This is same feature as "Preserve UVs" on 3dsmax.  
 Preserve UVs when you edit mesh.
@@ -212,7 +213,7 @@ Preserve UVs when you edit mesh.
 
 # Mirror UV
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Copy/Paste UV mirrored.  
 This feature is based on below add-on.  
@@ -226,7 +227,7 @@ This feature is based on below add-on.
 
 # World Scale UV
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Scale UVs along with mesh size.  
 This feature is based on below add-on.  
@@ -243,13 +244,25 @@ This feature is based on below add-on.
 
 # Unwrap Constraint
 
-*Location: 3D View on Edit Mode*
+*Location: 3D View in Edit Mode*
 
 Keep U or V coordinate when you unwrap UV.  
 It is similar to Maya's Unfold Constraints.
 
 [![](http://img.youtube.com/vi/aI6Bt2KEfF8/0.jpg)](https://www.youtube.com/watch?v=aI6Bt2KEfF8)
 
-1. faces which you want to unwrap
+1. Select faces which you want to unwrap
 2. Press key **U**
 3. Click **Unwrap Constraint**
+
+# Preserve UV Aspect
+
+*Location: 3D View in Edit Mode*
+
+Preserve UV aspect when you change texture.
+
+[![](http://img.youtube.com/vi/A-gIQngE1i4/0.jpg)](https://www.youtube.com/watch?v=A-gIQngE1i4)
+
+1. Select face you want to paste UV
+2. Press key **U**
+3. Click **Preserve UV Aspect** > (Target image you want pasting to)

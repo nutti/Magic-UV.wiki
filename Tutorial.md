@@ -106,17 +106,14 @@ Copy/Paste UV among objects with same topology.
 [![](http://img.youtube.com/vi/p1W6jugsyZw/0.jpg)](https://www.youtube.com/watch?v=p1W6jugsyZw)  
 [![](http://img.youtube.com/vi/LicrCKTV5kM/0.jpg)](https://www.youtube.com/watch?v=LicrCKTV5kM)  
 
-1. Select face which UV will be copied  
-(You can select more than two faces)
+1. Select **2 adjacent faces** to determine the direction of the UV-mapping that will be copied
 2. Press key **U**
 3. Click **Transfer UV** > **Transfer UV Copy**
-4. Select face which UV will be pasted  
-(You **MUST** select same number of face to be copied)
-  * You can select faces throughout more than 2 meshes.
-  * If you have faces you don't want to copy/paste, hide them.
+4. In an another mesh, that have the same count of visible faces, select 2 adjacent faces to specify the direction of the pasted UV-mapping.
 5. Press key **U**
 6. Click **Transfer UV** > **Transfer UV Paste**
-7. (*optional*) You can control precision or strategy from toolshelf option when UVs are transfered incorrectly.
+7. (*optional*) In both meshes you can hide (key **H**) all faces where the UV-mappings should not be altered.
+  * If you leave in the destination mesh multiple isles (with the same count of faces) unhidden and 2 faces selected, the UV-mapping will be transferred to each isle.
 
 ## Transfer UV to multiple meshes
 

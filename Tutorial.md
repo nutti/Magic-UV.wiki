@@ -272,6 +272,8 @@ Preserve UV aspect when you change texture.
 
 Realize UVW Mapping.
 
+[![](http://img.youtube.com/vi/nmxt2jg4lHE/0.jpg)](https://www.youtube.com/watch?v=nmxt2jg4lHE)
+
 1. Select face you want to adapt UVW mapping
 2. Press key **U**
 3. Click **UVW** > **Box Map** or **Best Planer Map** (Select algorithm which you want to adapt)

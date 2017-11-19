@@ -2,6 +2,8 @@
 
 |Version|Link|
 |---|---|
+|4.5|This Page|
+|4.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/89625d28e1890786c9cad7e5211283f46db7714b)|
 |4.1|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/16fe94b91fb032607f66562117168f753d79a855)|
 |4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|
 |3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
@@ -263,3 +265,13 @@ Preserve UV aspect when you change texture.
 1. Select face you want to paste UV
 2. Press key **U**
 3. Click **Preserve UV Aspect** > (Target image you want pasting to)
+
+# UVW Map
+
+*Location: 3D View in Edit Mode*
+
+Realize UVW Mapping.
+
+1. Select face you want to adapt UVW mapping
+2. Press key **U**
+3. Click **UVW** > **Box Map** or **Best Planer Map** (Select algorithm which you want to adapt)

@@ -1,2 +1,2 @@
 No shortcut key is assigned for this add-on.  
-If you want assign shortcut key, you should assign key manually.
+If you want to assign shortcut key, you must do it manually.

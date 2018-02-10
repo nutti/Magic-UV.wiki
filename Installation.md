@@ -25,7 +25,7 @@ And location of add-on folder depends on your operating system.
 |Mac|```/Users/<username>/Library/Application Support/Blender/<blender_version>/scripts/addons```|
 |Linux|```/home/<username>/.config/blender/<blender_version>/scripts/addons```|
 
-* Notice: If you use Blender which version is >= 2.79, you must remove released Magic UV add-on at first.*
+*Notice: If you use Blender which version is >= 2.79, you must remove released Magic UV add-on at first.*
 
 
 #### 4. Enable add-on

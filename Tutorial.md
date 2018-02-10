@@ -54,7 +54,7 @@ Copy and paste UV coordinates based on the mesh's topology.
 
 | | |
 |---|---|
-|Location|**View3D** > **Tool shelf** > **Transfer UV**|
+|Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
 1. Click check box **Transfer UV** to show Transfer UV menu
@@ -72,25 +72,21 @@ Copy and paste UV coordinates based on the mesh's topology.
 * If **Invert Normals** option is enabled, you can copy/paste to the mirrored mesh
 
 
-
-
-
 # Flip/Rotate UV
-
-
-
-
-*Location: 3D View in Edit Mode*
 
 Flip or rotate UV.
 
-[![](http://img.youtube.com/vi/qp2Kn1fN96Q/0.jpg)](https://www.youtube.com/watch?v=qp2Kn1fN96Q)
+| | |
+|---|---|
+|Location|**View3D** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
 
-1. Select faces which UV will be flipped/rotated.
-2. Press key **U**
+1. Click check box **Flip/Rotate UV** to show Flip/Rotate UV menu
+2. Select faces whose UV you want to flip or rotate.
 3. Click **Flip/Rotate UV**
-4. You can flip or rotate UV from toolshelf option
+4. Change value **Flip UV** or **Rotate UV** in Tool shelf option
 
+* If **Seams** option is enabled, you can also flip/rotate seams
 
 
 # Manipulate UV with Bounding Box in UV Editor

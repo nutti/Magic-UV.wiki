@@ -1,11 +1,29 @@
+*Notice: From Blender >=2.79, the newest stable version of Magic UV is included on Blender by default. If you use it, you can skip step from 1 to 3*
+
 #### 1. Download zip archive from below links
 
-| | |
+|Version|Download URL|
 |---|---|
-|Stable version|https://github.com/nutti/Magic-UV/releases|
-|Unstable version|https://github.com/nutti/Magic-UV/archive/develop.zip|
+|*unstable*|[Download](https://github.com/nutti/Magic-UV/archive/develop.zip)|
+|5.0|[Download](https://github.com/nutti/Magic-UV/releases/tag/v5.0)|
+|4.5|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.5)|
+|4.4|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.4)|
+|4.3|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.3)|
+|4.2|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.2)|
+|4.1|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.1)|
+|4.0|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.0)|
+|3.2|[Download](https://github.com/nutti/Magic-UV/releases/tag/v3.2)|
+|3.1|[Download](https://github.com/nutti/Magic-UV/releases/tag/v3.1)|
+|3.0|[Download](https://github.com/nutti/Magic-UV/releases/tag/v3.0)|
+|2.2|[Download](https://github.com/nutti/Magic-UV/releases/tag/v2.2)|
+|2.1|[Download](https://github.com/nutti/Magic-UV/releases/tag/v2.1)|
+|2.0|[Download](https://github.com/nutti/Magic-UV/releases/tag/v2.0)|
+|1.1|[Download](https://github.com/nutti/Magic-UV/releases/tag/v1.1)|
+|1.0|[Download](https://github.com/nutti/Magic-UV/releases/tag/v1.0)|
+
 
 #### 2. Unzip it
+
 
 #### 3. Copy add-on sources into your add-on folder
 

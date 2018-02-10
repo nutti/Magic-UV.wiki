@@ -24,7 +24,7 @@ Copy and paste UV coordinates among same/different object's faces.
 
 | | |
 |---|---|
-|Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
+|Location|**3D View** > **Tool shelf** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
 [Usage]
@@ -44,7 +44,7 @@ Copy and paste UV coordinates among same topology objects.
 
 | | |
 |---|---|
-|Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
+|Location|**3D View** > **Tool shelf** > **Copy/Paste UV**|
 |Mode|**Object**|
 
 [Usage]
@@ -63,7 +63,7 @@ Copy and paste UV coordinates based on the mesh's topology.
 
 | | |
 |---|---|
-|Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
+|Location|**3D View** > **Tool shelf** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
 [Usage]
@@ -87,7 +87,7 @@ Flip or rotate UV.
 
 | | |
 |---|---|
-|Location|**View3D** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -106,7 +106,7 @@ Make mirrored UV. This feature is derived from below add-on.
 
 | | |
 |---|---|
-|Location|**View3D** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -114,6 +114,29 @@ Make mirrored UV. This feature is derived from below add-on.
 2. Select faces you want to refer
 3. Choose the axis of the mirror direction
 4. Click **Mirror**
+
+
+# Move UV
+
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+Move UV with a mouse in 3D View. This feature is based on below add-on.  
+[Add-on: Move the UV from the 3D view](https://blenderartists.org/forum/showthread.php?256424-ADDON-Move-the-UV-from-the-3D-view)
+
+[Usage]
+1. Click check box **Move UV** to show Move UV menu
+2. Select vertices/edges/faces whose UV you want to move
+3. Click **Start**
+4. Press **Mouse Left Button** to start moving UV
+5. You can move UV with mouse
+6. Press **Mouse Left Button** to stop moving UV
+
+* If you want to cancel moving UV, press **Mouse Right Button**
+
+
 
 
 
@@ -134,21 +157,7 @@ UV editing with Bounding Box in Image/UV Editor which likes Photoshop/GIMP's Bou
 3. Manipulate UV by Bounding Box (Manipulation follows the Photoshop/Gimp Bounding Box rules)
 4. Press **Hide UV Bounding Box** to stop manipulation
 
-# Move UV from 3D View
 
-*Location: 3D View in Edit Mode*
-
-Move UV with mouse in 3D View.  
-This feature is based on below add-on.  
-[ADDON: Move the UV from the 3D view](https://blenderartists.org/forum/showthread.php?256424-ADDON-Move-the-UV-from-the-3D-view)
-
-[![](http://img.youtube.com/vi/l9j6cT5R51Q/0.jpg)](https://www.youtube.com/watch?v=l9j6cT5R51Q)
-
-1. Press key **U**
-2. Click **Move the UV from 3D View**
-3. Press **mouse left button** to start
-4. Move UV by moving mouse
-5. Press **mouse left button** to stop / Press **mouse right button** to cancel
 
 # Texture Projection
 

@@ -9,68 +9,28 @@
 |4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|
 |3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
 
-# Copy/Paste UV Coordinates
+# Copy/Paste UV
 
-*Location: 3D View in Edit Mode*
+## Among faces
 
-Copy/Paste UV among same/different object's faces.
+Copy and paste UV coordinates among same/different object's faces.
 
-[![](http://img.youtube.com/vi/YB2ykesaKi8/0.jpg)](https://www.youtube.com/watch?v=YB2ykesaKi8)
+| | |
+|---|---|
+|Location|*View3D* > *Tool shelf* > *Copy/Paste UV*|
+|Mode|*Edit*|
 
-## Default
+1. Click check box *Copy/Paste UV* to show Copy/Paste UV menu
+2. Select faces that have UV you want to copy
+3. Click *Copy* > (Target UV Map)
+4. Select faces that have UV you want to paste
+6. Click *Paste* > (Target UV Map)
 
-1. Select face which UV will be copied
-2. Press key **U**
-3. Click **Copy/Paste UV** > **Copy UV** > **[Default]**
-4. Select face which UV will be pasted
-5. Press key **U**
-6. Click **Copy/Paste UV** > **Paste UV** > **[Default]**
-7. *(optional)* You can flip or rotate UV from tool-shelf option
+* *Selection Sequence* option provides a way to specify the ordering of copied/pasted faces by face selection.
+* If *Seams* option is enabled, you can also copy/paste seams.
+* *Strategy* option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces.
 
-## Between specified UV maps
-
-1. Select faces which UV will be copied
-2. Press key **U**
-3. Click **Copy/Paste UV** > **Copy UV** > (UV map you want to copied)
-4. Select faces which UV will be pasted
-5. Press key **U**
-6. Click **Copy/Paste UV** > **Paste UV** > (UV map you want to pasted)
-7. *(optional)* You can flip or rotate UV from tool-shelf option
-
-# Copy/Paste UV Coordinates (by selection sequence)
-
-*Location: 3D View in Edit Mode*
-
-Copy/Paste UV among same/different object's faces.  
-Sequence of copy/paste depends on sequence of face selection.
-
-[![](http://img.youtube.com/vi/8XtxBE7i8NA/0.jpg)](https://www.youtube.com/watch?v=8XtxBE7i8NA)
-
-## Default
-
-1. Select faces which UV will be copied  
-(You can select more than two faces)
-2. Press key **U**
-3. Click **Copy/Paste UV** > **Copy UV (Selection Sequence)** > **[Default]**
-4. Select faces which UV will be pasted  
-(You **MUST** select same number of face to be copied)
-5. Press key **U**
-6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > **[Default]**
-7. *(optional)* You can flip or rotate UV from toolshelf option
-
-## Between specified UV maps
-
-1. Select faces which UV will be copied  
-(You can select more than two faces)
-2. Press key **U**
-3. Click **Copy/Paste UV** > **Copy UV (Selection Sequence)** > (UV map you want to be copied)
-4. Select faces which UV will be pasted  
-(You **MUST** select same number of face to be copied)
-5. Press key **U**
-6. Click **Copy/Paste UV** > **Paste UV (Selection Sequence)** > (UV map you want to be pasted)
-7. *(optional)* You can flip or rotate UV from toolshelf option
-
-# Copy/Paste UV Coordinates (Among same objects)
+## Among objects
 
 *Location: 3D View in Object Mode*
 

@@ -2,7 +2,8 @@
 
 |Version|Link|
 |---|---|
-|4.5|This Page|
+|5.0|This Page|
+|4.5|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/64c9b46571c38ebc58fe46323a90aef0677adf49)|
 |4.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/89625d28e1890786c9cad7e5211283f46db7714b)|
 |4.1|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/16fe94b91fb032607f66562117168f753d79a855)|
 |4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|

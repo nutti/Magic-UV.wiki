@@ -17,18 +17,18 @@ Copy and paste UV coordinates among same/different object's faces.
 
 | | |
 |---|---|
-|Location|*View3D* > *Tool shelf* > *Copy/Paste UV*|
-|Mode|*Edit*|
+|Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
+|Mode|**Edit**|
 
-1. Click check box *Copy/Paste UV* to show Copy/Paste UV menu
+1. Click check box **Copy/Paste UV** to show Copy/Paste UV menu
 2. Select faces that have UV you want to copy
-3. Click *Copy* > (Target UV Map)
+3. Click **Copy** > **(Target UV Map)**
 4. Select faces that have UV you want to paste
-6. Click *Paste* > (Target UV Map)
+6. Click **Paste** > **(Target UV Map)**
 
-* *Selection Sequence* option provides a way to specify the ordering of copied/pasted faces by face selection.
-* If *Seams* option is enabled, you can also copy/paste seams.
-* *Strategy* option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces.
+* **Selection Sequence** option provides a way to specify the ordering of copied/pasted faces by face selection.
+* If **Seams** option is enabled, you can also copy/paste seams.
+* **Strategy** option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces.
 
 ## Among objects
 

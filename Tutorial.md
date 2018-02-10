@@ -15,6 +15,8 @@
 * [Transfer UV](#transfer-uv)
 * [Flip/Rotate UV](#fliprotate-uv)
 * [Mirror UV](#mirror-uv)
+* [Move UV](#move-uv)
+* [World Scale UV](#world-scale-uv)
 
 # Copy/Paste UV
 

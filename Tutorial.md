@@ -21,32 +21,64 @@ Copy and paste UV coordinates among same/different object's faces.
 |Mode|**Edit**|
 
 1. Click check box **Copy/Paste UV** to show Copy/Paste UV menu
-2. Select faces that have UV you want to copy
+2. Select faces whose UV you want to copy
 3. Click **Copy** > **(Target UV Map)**
-4. Select faces that have UV you want to paste
-6. Click **Paste** > **(Target UV Map)**
+4. Select faces whose UV you want to paste
+5. Click **Paste** > **(Target UV Map)**
 
-* **Selection Sequence** option provides a way to specify the ordering of copied/pasted faces by face selection.
-* If **Seams** option is enabled, you can also copy/paste seams.
-* **Strategy** option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces.
+* **Selection Sequence** option provides a way to specify the ordering of copied/pasted faces by face selection
+* If **Seams** option is enabled, you can also copy/paste seams
+* **Strategy** option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces
 
 ## Among objects
 
-*Location: 3D View in Object Mode*
+Copy and paste UV coordinates among same topology objects.
 
-Copy/Paste UV among objects.  
-Objects must be same topology.
+| | |
+|---|---|
+|Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
+|Mode|**Object**|
 
-[![](http://img.youtube.com/vi/mLzkQsiv3qA/0.jpg)](https://www.youtube.com/watch?v=mLzkQsiv3qA)
+1. Select object whose UV you want to copy
+2. Click **Copy** > **(Target UV Map)**
+3. Select objects whose UV you want to paste
+4. Click **Paste** > **(Target UV Map)**
 
-1. Select object whose UV coordinates will be copied
-2. Click **Object** > **Copy/Paste UV** > **Copy UV** > (UV map you want to be copied)
-3. Select object whose UV coordinates will be pasted  
-(You can select more than 2 objects)
-4. Click **Object** > **Copy/Paste UV** > **Paste UV** > (UV map you want to be pasted)  
-(If object does not have UV map, default UV map is selected)
+* If **Seams** option is enabled, you can also copy/paste seams
+* You can paste UV to the multiple objects
 
-# Flip/Rotate UVs
+
+# Transfer UV
+
+Copy and paste UV coordinates based on the mesh's topology.
+
+| | |
+|---|---|
+|Location|**View3D** > **Tool shelf** > **Transfer UV**|
+|Mode|**Edit**|
+
+1. Click check box **Transfer UV** to show Transfer UV menu
+2. Select **2 adjacent faces** of the mesh whose UV you want to copy
+3. Click **Copy**
+4. Select **2 adjacent faces** of the mesh whose UV you want to paste
+5. Click **Paste**
+
+*NOTICE: Copied/Pasted mesh must have the same number of faces*
+
+
+* Transfer UV ignore the hidden faces.
+* You can paste UV to the multiple meshes
+* If **Seams** option is enabled, you can also copy/paste seams
+* If **Invert Normals** option is enabled, you can copy/paste to the mirrored mesh
+
+
+
+
+
+# Flip/Rotate UV
+
+
+
 
 *Location: 3D View in Edit Mode*
 
@@ -59,32 +91,7 @@ Flip or rotate UV.
 3. Click **Flip/Rotate UV**
 4. You can flip or rotate UV from toolshelf option
 
-# Transfer UV
 
-*Location: 3D View in Edit Mode*
-
-Copy/Paste UV among objects with same topology.
-
-[![](http://img.youtube.com/vi/rbP0hExl3Zc/0.jpg)](https://www.youtube.com/watch?v=rbP0hExl3Zc)  
-[![](http://img.youtube.com/vi/p1W6jugsyZw/0.jpg)](https://www.youtube.com/watch?v=p1W6jugsyZw)  
-[![](http://img.youtube.com/vi/LicrCKTV5kM/0.jpg)](https://www.youtube.com/watch?v=LicrCKTV5kM)  
-
-1. Select **2 adjacent faces** to determine the direction of the UV-mapping that will be copied
-2. Press key **U**
-3. Click **Transfer UV** > **Transfer UV Copy**
-4. In an another mesh, that have the same count of visible faces, select 2 adjacent faces to specify the direction of the pasted UV-mapping.
-5. Press key **U**
-6. Click **Transfer UV** > **Transfer UV Paste**
-7. (*optional*) In both meshes you can hide (key **H**) all faces where the UV-mappings should not be altered.
-    * If you leave in the destination mesh multiple isles (with the same count of faces) unhidden and 2 faces selected, the UV-mapping will be transferred to each isle.
-
-## Transfer UV to multiple meshes
-
-[![](http://img.youtube.com/vi/ddq1J_y1RMc/0.jpg)](https://www.youtube.com/watch?v=ddq1J_y1RMc)  
-
-## Transfer UV for unhidden only
-
-[![](http://img.youtube.com/vi/WPtzYej6n0Y/0.jpg)](https://www.youtube.com/watch?v=WPtzYej6n0Y)
 
 # Manipulate UV with Bounding Box in UV Editor
 

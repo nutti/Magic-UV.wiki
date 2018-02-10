@@ -102,7 +102,7 @@ Flip or rotate UV.
 # Mirror UV
 
 Make mirrored UV. This feature is derived from below add-on.  
-[Add-on: Copy UVs from Mirror](http://blenderaddonlist.blogspot.jp/2015/05/addon-copy-uvs-from-mirror.html)
+[Addon: Copy UVs from Mirror](http://blenderaddonlist.blogspot.jp/2015/05/addon-copy-uvs-from-mirror.html)
 
 | | |
 |---|---|
@@ -123,8 +123,8 @@ Make mirrored UV. This feature is derived from below add-on.
 |Location|**3D View** > **Tool shelf** > **UV Manipulation**|
 |Mode|**Edit**|
 
-Move UV with a mouse in 3D View. This feature is based on below add-on.  
-[Add-on: Move the UV from the 3D view](https://blenderartists.org/forum/showthread.php?256424-ADDON-Move-the-UV-from-the-3D-view)
+Move UV with a mouse in 3D View. This feature is derived from below add-on.  
+[ADDON: Move the UV from the 3D view](https://blenderartists.org/forum/showthread.php?256424-ADDON-Move-the-UV-from-the-3D-view)
 
 [Usage]
 1. Click check box **Move UV** to show Move UV menu
@@ -135,6 +135,28 @@ Move UV with a mouse in 3D View. This feature is based on below add-on.
 6. Press **Mouse Left Button** to stop moving UV
 
 * If you want to cancel moving UV, press **Mouse Right Button**
+
+
+# World Scale UV
+
+Measure and set texel density. This feature is derived from below add-on.  
+[[Addon] World Scale UV](https://blenderartists.org/forum/showthread.php?275652-Addon-World-Scale-UV)
+
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **World Scale UV** to show World Scale UV menu
+2. Select face you want to measure texel density
+3. Click **Measure**
+4. You can see mesh area, UV area and density
+5. Select face you want to apply texel density.
+6. Click **Apply**
+
+* **Mode** option provides a way to change the calculation method of applying texel density
+* **Origin** option changes the UV origin after applying texel density
 
 
 
@@ -217,22 +239,7 @@ Preserve UVs when you edit mesh.
 
 
 
-# World Scale UV
 
-*Location: 3D View in Edit Mode*
-
-Scale UVs along with mesh size.  
-This feature is based on below add-on.  
-[[Addon] World Scale UV](https://blenderartists.org/forum/showthread.php?275652-Addon-World-Scale-UV)
-
-[![](http://img.youtube.com/vi/S876GhnIddU/0.jpg)](https://www.youtube.com/watch?v=S876GhnIddU)
-
-1. Select face whose scale will be measured.
-2. Press **U** key.
-3. Execute **World Scale UV** > **Measure**
-4. Select face which will apply world scale UV.
-5. Press **U** key.
-6. Execute **World Scale UV** > **Apply**
 
 # Unwrap Constraint
 

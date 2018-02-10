@@ -9,6 +9,13 @@
 |4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|
 |3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
 
+# Contents
+
+* [Copy/Pate UV]()
+* [Transfer UV]()
+* [Flip/Rotate UV]()
+* [Mirror UV]()
+
 # Copy/Paste UV
 
 ## Among faces
@@ -20,6 +27,7 @@ Copy and paste UV coordinates among same/different object's faces.
 |Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
+[Usage]
 1. Click check box **Copy/Paste UV** to show Copy/Paste UV menu
 2. Select faces whose UV you want to copy
 3. Click **Copy** > **(Target UV Map)**
@@ -39,6 +47,7 @@ Copy and paste UV coordinates among same topology objects.
 |Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
 |Mode|**Object**|
 
+[Usage]
 1. Select object whose UV you want to copy
 2. Click **Copy** > **(Target UV Map)**
 3. Select objects whose UV you want to paste
@@ -57,6 +66,7 @@ Copy and paste UV coordinates based on the mesh's topology.
 |Location|**View3D** > **Tool shelf** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
+[Usage]
 1. Click check box **Transfer UV** to show Transfer UV menu
 2. Select **2 adjacent faces** of the mesh whose UV you want to copy
 3. Click **Copy**
@@ -64,7 +74,6 @@ Copy and paste UV coordinates based on the mesh's topology.
 5. Click **Paste**
 
 *NOTICE: Copied/Pasted mesh must have the same number of faces*
-
 
 * Transfer UV ignore the hidden faces.
 * You can paste UV to the multiple meshes
@@ -81,12 +90,35 @@ Flip or rotate UV.
 |Location|**View3D** > **Tool shelf** > **UV Manipulation**|
 |Mode|**Edit**|
 
+[Usage]
 1. Click check box **Flip/Rotate UV** to show Flip/Rotate UV menu
 2. Select faces whose UV you want to flip or rotate.
 3. Click **Flip/Rotate UV**
 4. Change value **Flip UV** or **Rotate UV** in Tool shelf option
 
 * If **Seams** option is enabled, you can also flip/rotate seams
+
+
+# Mirror UV
+
+Make mirrored UV. This feature is derived from below add-on.  
+[Add-on: Copy UVs from Mirror](http://blenderaddonlist.blogspot.jp/2015/05/addon-copy-uvs-from-mirror.html)
+
+| | |
+|---|---|
+|Location|**View3D** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Mirror UV** to show Mirror UV menu
+2. Select faces you want to refer
+3. Choose the axis of the mirror direction
+4. Click **Mirror**
+
+
+
+
+
 
 
 # Manipulate UV with Bounding Box in UV Editor
@@ -174,19 +206,7 @@ Preserve UVs when you edit mesh.
 5. Press key **U**
 6. Click **Texture Lock** > **Texture Lock Stop (Interactive mode)**
 
-# Mirror UV
 
-*Location: 3D View in Edit Mode*
-
-Copy/Paste UV mirrored.  
-This feature is based on below add-on.  
-[Addon: Copy UVs from Mirror](http://blenderaddonlist.blogspot.jp/2015/05/addon-copy-uvs-from-mirror.html)
-
-[![](http://img.youtube.com/vi/SpgoLsnbc-I/0.jpg)](https://www.youtube.com/watch?v=SpgoLsnbc-I)
-
-1. faces which you want to mirror UV
-2. Press key **U**
-3. Click **Mirror UV**
 
 # World Scale UV
 

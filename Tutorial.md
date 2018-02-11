@@ -23,12 +23,13 @@
 * [UV Sculpt](#uv-sculpt)
 * [Unwrap Constraint](#unwrap-constraint)
 * [Texture Projection](#texture-lock)
+* [UVW](#uvw)
 
 # Copy/Paste UV
 
-## Among faces
+## Among faces (in 3D View)
 
-Copy and paste UV coordinates among same/different object's faces.
+Copy and paste UV coordinates among same/different object's faces in 3D View.
 
 | | |
 |---|---|
@@ -46,6 +47,22 @@ Copy and paste UV coordinates among same/different object's faces.
 * If **Seams** option is enabled, you can also copy/paste seams
 * **Strategy** option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces
 * You can flip or rotate UV by changing **Flip Copied UV** option or **Rotate Copied UV** option in tool shelf option
+
+## Among faces (in UV/Image Editor)
+
+Copy and paste UV coordinates among same/different object's faces in UV/Image Editor.
+
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **Copy/Paste UV**|
+|Mode|**Edit**|
+
+[Usage]
+1. Select UVs you want to copy
+2. Click **Copy**
+3. Select UVs you want to paste
+4. Click **Paste**
+
 
 ## Among objects
 

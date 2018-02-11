@@ -179,6 +179,38 @@ Change assigned texture with preserving UV aspect.
 * **Origin** option changes the UV origin after changing texture
 
 
+# Texture Lock
+
+Preserve UV while you edit the mesh.
+This feature is same as "Preserve UVs" feature on 3dsmax.  
+
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+## Normal Mode
+
+1. Select vertices/edges/faces which you want to preserve UV
+2. Click **Lock**
+3. Transform vertices/edges/faces as you like
+4. Click **Unlock**, you can return to the UV before locking
+
+## Interactive mode
+
+1. Select vertices/edges/faces which you want to preserve UV
+2. Click **Start**
+3. Preserve UV even if you transform vertices/edges/faces
+4. Click **Stop**
+
+
+
+
+
+
+
+
+
 
 
 
@@ -227,34 +259,7 @@ Integrate same island's shape when Island Packing is done.
 1. Select faces whose UVs will be packed
 2. Press **UVs** > **Pack UV** in UV/Image Editor to start packing
 
-# Texture Lock
 
-*Location: 3D View in Edit Mode*
-
-This is same feature as "Preserve UVs" on 3dsmax.  
-Preserve UVs when you edit mesh.
-
-## Default
-
-[![](http://img.youtube.com/vi/DSoeIm4eP7Y/0.jpg)](https://www.youtube.com/watch?v=DSoeIm4eP7Y)
-
-1. Select vertices/edges/faces which you want to preserve UV
-2. Press key **U**
-3. Click **Texture Lock** > **Start**
-4. Transform vertices/edges/faces
-5. Press key **U**
-6. Click **Texture Lock** > **Stop**
-
-## Interactive mode
-
-[![](http://img.youtube.com/vi/id4Satyi6c4/0.jpg)](https://www.youtube.com/watch?v=id4Satyi6c4)
-
-1. Select vertices/edges/faces which you want to preserve UV
-2. Press key **U**
-3. Click **Texture Lock** > **Texture Lock Start (Interactive mode)**
-4. Transform vertices/edges/faces
-5. Press key **U**
-6. Click **Texture Lock** > **Texture Lock Stop (Interactive mode)**
 
 
 

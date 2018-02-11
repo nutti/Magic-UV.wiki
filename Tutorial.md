@@ -22,6 +22,7 @@
 * [Texture Wrap](#texture-wrap)
 * [UV Sculpt](#uv-sculpt)
 * [Unwrap Constraint](#unwrap-constraint)
+* [Texture Projection](#texture-lock)
 
 # Copy/Paste UV
 
@@ -269,7 +270,7 @@ UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV/Image E
 
 # Unwrap Constraint
 
-Unwrap UV with an axis fixed.
+Unwrap UV with an axis fixed. This feature is same as "Unfold Constraints" feature on Maya.
 
 | | |
 |---|---|
@@ -310,9 +311,22 @@ Project the texture to the mesh while displaying texture image in 3D View.
 * If **Assign UV Map** is enabled, assign new UV map when no UV is assigned to the mesh
 
 
+# UVW
 
+UVW mapping.
 
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Mapping**|
+|Mode|**Edit**|
 
+[Usage]
+1. Click check box **UVW** to show UVW menu
+2. Select face you want to apply UVW mapping
+3. Click **Box** if you apply Box mapping, or click **Best Planner** if you apply Best Planner mapping
+
+* If **Assign UV Map** is enabled, assign new UV map when no UV is assigned to the mesh
+* From tool shelf option, you can tweak mapping configuration 
 
 
 
@@ -349,29 +363,5 @@ Integrate same island's shape when Island Packing is done.
 
 
 
-# Unwrap Constraint
-
-*Location: 3D View in Edit Mode*
-
-Keep U or V coordinate when you unwrap UV.  
-It is similar to Maya's Unfold Constraints.
-
-[![](http://img.youtube.com/vi/aI6Bt2KEfF8/0.jpg)](https://www.youtube.com/watch?v=aI6Bt2KEfF8)
-
-1. Select faces which you want to unwrap
-2. Press key **U**
-3. Click **Unwrap Constraint**
 
 
-
-# UVW Map
-
-*Location: 3D View in Edit Mode*
-
-Realize UVW Mapping.
-
-[![](http://img.youtube.com/vi/nmxt2jg4lHE/0.jpg)](https://www.youtube.com/watch?v=nmxt2jg4lHE)
-
-1. Select face you want to adapt UVW mapping
-2. Press key **U**
-3. Click **UVW** > **Box Map** or **Best Planer Map** (Select algorithm which you want to adapt)

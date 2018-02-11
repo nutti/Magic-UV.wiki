@@ -233,6 +233,36 @@ Texture wrap can set texture coordinate along to the mesh structure.
 * If **Selection Sequence** option is enabled, you can select multiple faces and apply **Set**. The application order follows the selection sequence
 
 
+# UV Sculpt
+
+UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV/Image Editor.
+
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **UV Sculpt** to show UV Sculpt menu
+2. Select faces whose UV you want to sculpt
+3. Click **Start**
+4. Sculpt UV as you like (See detail each tool's usage)
+5. Click **Stop**
+
+| | |
+|---|---|
+|Grab|Move UV along to the mouse movement while you press **Mouse Left Button**|
+|Relax|Relax UV while you press **Mouse Left Button**|
+|Pinch|Pinch UV while you press **Mouse Left Button**|
+
+* If **Show Brush** option is enabled, display the brush's effective range while sculpting
+* **Radius** option provides the way to change the brush radius
+* **Strength** option provides the way to change the effectiveness
+* You can change tool from **Tools** option
+* **Method** option (only available on Relax tool) provides the way to change the relax method
+* If **Invert** option (only available on Pinch tool) is enabled, the direction of pinch will be inverted
+
+
 
 
 

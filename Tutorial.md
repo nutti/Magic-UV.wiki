@@ -20,6 +20,7 @@
 * [Preserve UV Aspect](#preserve-uv-aspect)
 * [Texture Lock](#texture-lock)
 * [Texture Wrap](#texture-wrap)
+* [UV Sculpt](#uv-sculpt)
 
 # Copy/Paste UV
 
@@ -42,6 +43,7 @@ Copy and paste UV coordinates among same/different object's faces.
 * **Selection Sequence** option provides a way to specify the ordering of copied/pasted faces by face selection
 * If **Seams** option is enabled, you can also copy/paste seams
 * **Strategy** option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces
+* You can flip or rotate UV by changing **Flip Copied UV** option or **Rotate Copied UV** option in tool shelf option
 
 ## Among objects
 
@@ -120,6 +122,7 @@ Make mirrored UV. This feature is derived from below add-on.
 3. Choose the axis of the mirror direction
 4. Click **Mirror**
 
+* **Error** option in tool shelf option can change the error threshold for mirror
 
 # Move UV
 
@@ -263,8 +266,22 @@ UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV/Image E
 * If **Invert** option (only available on Pinch tool) is enabled, the direction of pinch will be inverted
 
 
+# Unwrap Constraint
 
+Unwrap UV with an axis fixed.
 
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Mapping**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Unwrap Constraint** to show Unwrap Constraint menu
+2. Select faces whose UV you want to unwrap
+3. Enable or disable **U-Constraint** option and **V-constraint** option to fix axis while unwrapping
+4. Click **Unwrap**
+
+* Default unwrap option is available from tool shelf option
 
 
 

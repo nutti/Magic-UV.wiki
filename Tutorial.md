@@ -21,6 +21,7 @@
 * [Texture Lock](#texture-lock)
 * [Texture Wrap](#texture-wrap)
 * [UV Sculpt](#uv-sculpt)
+* [Unwrap Constraint](#unwrap-constraint)
 
 # Copy/Paste UV
 
@@ -284,6 +285,36 @@ Unwrap UV with an axis fixed.
 * Default unwrap option is available from tool shelf option
 
 
+# Texture Projection
+
+Project the texture to the mesh while displaying texture image in 3D View.
+
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Mapping**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Texture Projection** to show Texture Projection menu
+2. Select faces whose UV you want to apply Texture Projection
+3. Select the texture to be projected
+4. Click **Start** to display the texture
+5. Adjust texture size and the mesh location to decide the location of projection
+6. Click **Project** to project texture to UV
+7. Click **Stop**
+
+* **Transparency** option provides the way to change transparency of the displayed texture
+* If **Adjust Window** is enabled, size of the displayed texture is adjusted to the window
+* **Magnitude** option (only available if Adjust Window is disabled) provides the way to change size of displayed texture
+* If **Texture Aspect Ratio** is enabled, keep the original aspect of the displayed texture 
+* If **Assign UV Map** is enabled, assign new UV map when no UV is assigned to the mesh
+
+
+
+
+
+
+
 
 
 
@@ -300,23 +331,6 @@ UV editing with Bounding Box in Image/UV Editor which likes Photoshop/GIMP's Bou
 3. Manipulate UV by Bounding Box (Manipulation follows the Photoshop/Gimp Bounding Box rules)
 4. Press **Hide UV Bounding Box** to stop manipulation
 
-
-
-# Texture Projection
-
-*Location: 3D View in Edit Mode*
-
-Project texture to mesh in View3D mode.
-
-[![](http://img.youtube.com/vi/iQKsTiOoWTY/0.jpg)](https://www.youtube.com/watch?v=iQKsTiOoWTY)
-
-1. Enable **Enable feature: Texture Projection** from add-on preference
-2. Select faces which will be projected
-3. Press **Start** on property of **Texture Projection** in View3D to start
-4. Select Image which will be projected to faces
-5. (optional) You can change texture magnitude and transparency
-6. Press **Project** to project texture to selected faces
-7. Press **Start** to stop
 
 # Pack UV (with same UV island packing)
 

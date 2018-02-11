@@ -191,23 +191,43 @@ This feature is same as "Preserve UVs" feature on 3dsmax.
 
 ## Normal Mode
 
-1. Select vertices/edges/faces which you want to preserve UV
-2. Click **Lock**
-3. Transform vertices/edges/faces as you like
-4. Click **Unlock**, you can return to the UV before locking
+[Usage]
+1. Click check box **Texture Lock** to show Texture Lock menu
+2. Select vertices/edges/faces which you want to preserve UV
+3. Click **Lock**
+4. Transform vertices/edges/faces as you like
+5. Click **Unlock**, you can return to the UV before locking
+
+* If **connect** option is enabled, you can keep UV connection by changing other face's UV. 
 
 ## Interactive mode
 
-1. Select vertices/edges/faces which you want to preserve UV
-2. Click **Start**
-3. Preserve UV even if you transform vertices/edges/faces
-4. Click **Stop**
+[Usage]
+1. Click check box **Texture Lock** to show Texture Lock menu
+2. Select vertices/edges/faces which you want to preserve UV
+3. Click **Start**
+4. Preserve UV even if you transform vertices/edges/faces
+5. Click **Stop**
 
 
+# Texture Wrap
 
+Texture wrap can set texture coordinate along to the mesh structure.
 
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
 
+[Usage]
+1. Click check box **Texture Wrap** to show Texture Wrap menu
+2. Select a face whose UV you want to refer as initial position
+3. Click **Refer**
+4. Select an adjacent face whose UV you want to set
+5. Click **Set**
 
+* If **Set and Refer** option is enabled, you don't need to click **Refer** after clicking **Set** as long as you refer same face 
+* If **Selection Sequence** option is enabled, you can select multiple faces and apply **Set**. The application order follows the selection sequence
 
 
 

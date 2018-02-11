@@ -367,7 +367,11 @@ Align UV. This feature is derived from below add-on.
 |Straighten|The endmost UVs|Straight line between begin UV and end UV|
 |XY-axis|The endmost UVs|Straight line along to X or Y axis|
 
-* If **Transmission** is enabled, UVs which
+* If **Transmission** option is enabled, align UVs which are located on vertical direction of selected UV
+* If **Select** option is enabled, the aligned UVs are selected
+* If **Vertical** option is enabled, align UVs for vertical direction by using influence of mesh vertex location
+* If **Horizontal** option is enabled, align UVs for horizontal direction by using influence of mesh vertex location
+* For XY-axis alignment, you can change the location (Middle, Right/Bottom, Left/Top) after UV alignment
 
 
 

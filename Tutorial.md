@@ -161,6 +161,23 @@ Measure and set texel density. This feature is derived from below add-on.
 * **Origin** option changes the UV origin after applying texel density
 
 
+# Preserve UV Aspect
+
+Change assigned texture with preserving UV aspect.
+
+| | |
+|---|---|
+|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Preserve UV Aspect** to show Preserve UV Aspect menu
+2. Select face you want to change texture
+3. Select texture you want to assign
+4. Click **Change Image**
+
+* **Origin** option changes the UV origin after changing texture
+
 
 
 
@@ -256,17 +273,7 @@ It is similar to Maya's Unfold Constraints.
 2. Press key **U**
 3. Click **Unwrap Constraint**
 
-# Preserve UV Aspect
 
-*Location: 3D View in Edit Mode*
-
-Preserve UV aspect when you change texture.
-
-[![](http://img.youtube.com/vi/A-gIQngE1i4/0.jpg)](https://www.youtube.com/watch?v=A-gIQngE1i4)
-
-1. Select face you want to paste UV
-2. Press key **U**
-3. Click **Preserve UV Aspect** > (Target image you want pasting to)
 
 # UVW Map
 

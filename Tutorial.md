@@ -346,6 +346,30 @@ UVW mapping.
 * From tool shelf option, you can tweak mapping configuration 
 
 
+# Align UV
+
+Align UV. This feature is derived from below add-on.
+[[AddOn] UV_Tool](https://blenderartists.org/forum/showthread.php?294904-AddOn-UV_Tool)
+
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Align UV** to show Align UV menu
+2. Select UVs you want to align (see details below)
+3. Click **Circle** or **Straighten** or **XY-axis** depending on your purpose
+
+|Align method|Select|Align to|
+|---|---|---|
+|Circle|All the outermost UVs|Round shape|
+|Straighten|The endmost UVs|Straight line between begin UV and end UV|
+|XY-axis|The endmost UVs|Straight line along to X or Y axis|
+
+* If **Transmission** is enabled, UVs which
+
+
 
 
 

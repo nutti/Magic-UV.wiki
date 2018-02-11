@@ -17,6 +17,9 @@
 * [Mirror UV](#mirror-uv)
 * [Move UV](#move-uv)
 * [World Scale UV](#world-scale-uv)
+* [Preserve UV Aspect](#preserve-uv-aspect)
+* [Texture Lock](#texture-lock)
+* [Texture Wrap](#texture-wrap)
 
 # Copy/Paste UV
 

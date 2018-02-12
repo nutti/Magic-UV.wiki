@@ -26,7 +26,8 @@
 * [UVW](#uvw)
 * [Align UV](#align-uv)
 * [Smooth UV](#smooth-uv)
-# [Select UV](#select-uv)
+* [Select UV](#select-uv)
+* [Pack UV (Extension)](#pack-uv-extension)
 
 
 # Copy/Paste UV
@@ -438,7 +439,25 @@ Apply island packing and integrate islands which have same shape.
 * Default Pack Islands option is available from tool shelf option in 3D View
 
 
+# Align UV Cursor
 
+Align UV cursor (2D Cursor in UV/Image Editor).
+
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Align UV Cursor** to show Align UV Cursor menu
+2. Select **Texture** or **UV** or **UV (Selected)** depending on your purpose (See details below)
+3. Click the position button (You can choose the position from 9 buttons)
+
+|Mode|Align to|
+|---|---|
+|Texture|Selected texture|
+|UV|Displayed UV (includes non-selected UV)|
+|UV (Selected)|Displayed UV (only selected UV)|
 
 
 

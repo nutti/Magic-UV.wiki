@@ -25,6 +25,7 @@
 * [Texture Projection](#texture-lock)
 * [UVW](#uvw)
 * [Align UV](#align-uv)
+* [Smooth UV](#smooth-uv)
 
 
 # Copy/Paste UV
@@ -395,6 +396,27 @@ Smooth UV. This feature is derived from below add-on.
 * If **Transmission** option is enabled, smooth UVs which are located on vertical direction of selected UV
 * If **Select** option is enabled, the smoothed UVs are selected
 * **Mesh Influence** option provides the way to change the influence of mesh structure when you apply smoothing
+
+
+# Select UV
+
+Select UV under the specific condition.
+
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Select UV** to show Select UV menu
+2. Select UVs you want to select (see details below)
+3. Click **Overlapped** or **Flipped** depending on your purpose
+
+|Feature|Select target|
+|---|---|
+|Overlapped|All overlapped faces|
+|Flipped|All flipped faces|
+
 
 
 

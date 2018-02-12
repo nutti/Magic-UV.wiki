@@ -247,7 +247,7 @@ This feature is same as "Preserve UVs" feature on 3dsmax.
 
 # Texture Wrap
 
-Texture wrap can set texture coordinate along to the mesh structure.
+Set texture coordinate along to the mesh structure.
 
 | | |
 |---|---|

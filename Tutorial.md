@@ -29,6 +29,7 @@
 * [Select UV](#select-uv)
 * [Pack UV (Extension)](#pack-uv-extension)
 * [Align UV Cursor](#align-uv-cursor)
+* [UV Cursor Location](#uv-cursor-location)
 
 
 # Copy/Paste UV
@@ -475,24 +476,23 @@ Set and display UV Cursor (2D Cursor in UV/Image Editor) location.
 2. UV cursor location is displayed, and you can set the new location as you like 
 
 
+# UV Bounding Box
 
+Transform UV with Bounding Box like a Photoshop/GIMP's Bounding Box.
 
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Mode|**Edit**|
 
+[Usage]
+1. Click check box **UV Bounding Box** to show UV Bounding Box menu
+2. Click **Display** to show the bounding box
+3. Transform UV with the bounding box as you like (You can transform UV same as Photoshop/Gimp)
+4. Click **Hide**
 
-
-
-# Manipulate UV with Bounding Box in UV Editor
-
-*Location: Image Editor in Edit Mode*
-
-UV editing with Bounding Box in Image/UV Editor which likes Photoshop/GIMP's Bounding Box transformation.
-
-[![](http://img.youtube.com/vi/6PgKoNmn0Jo/0.jpg)](https://www.youtube.com/watch?v=6PgKoNmn0Jo)
-
-1. Enable **Enable feature: UV Bouding Box** from add-on preference
-2. Press **Display UV Bounding Box** on property window in UV/Image Editor
-3. Manipulate UV by Bounding Box (Manipulation follows the Photoshop/Gimp Bounding Box rules)
-4. Press **Hide UV Bounding Box** to stop manipulation
+* If **Uniform Scaling** option is enabled, you can transform uniformly
+* **Boundary** option specify the boundary of the bounding box
 
 
 

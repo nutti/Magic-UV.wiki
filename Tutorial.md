@@ -26,6 +26,7 @@
 * [UVW](#uvw)
 * [Align UV](#align-uv)
 * [Smooth UV](#smooth-uv)
+# [Select UV](#select-uv)
 
 
 # Copy/Paste UV
@@ -304,7 +305,7 @@ Unwrap UV with an axis fixed. This feature is same as "Unfold Constraints" featu
 3. Enable or disable **U-Constraint** option and **V-constraint** option to fix axis while unwrapping
 4. Click **Unwrap**
 
-* Default unwrap option is available from tool shelf option
+* Default Unwrap option is available from tool shelf option
 
 
 # Texture Projection
@@ -418,6 +419,26 @@ Select UV under the specific condition.
 |Flipped|All flipped faces|
 
 
+# Pack UV (Extension)
+
+Apply island packing and integrate islands which have same shape.
+
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Pack UV (Extension)** to show Pack UV (Extension) menu
+2. Select faces whose UV you want to pack
+3. Click **Pack UV**
+
+* **Allowable Center Deviation** provides the way to specify the center deviation that regards as the same island
+* **Allowable Size Deviation** provides the way to specify the size deviation that regards as the same island
+* Default Pack Islands option is available from tool shelf option in 3D View
+
+
+
 
 
 
@@ -437,16 +458,7 @@ UV editing with Bounding Box in Image/UV Editor which likes Photoshop/GIMP's Bou
 4. Press **Hide UV Bounding Box** to stop manipulation
 
 
-# Pack UV (with same UV island packing)
 
-*Location: Image Editor in Edit Mode*
-
-Integrate same island's shape when Island Packing is done.
-
-[![](http://img.youtube.com/vi/9gEK6hYdMFs/0.jpg)](https://www.youtube.com/watch?v=9gEK6hYdMFs)
-
-1. Select faces whose UVs will be packed
-2. Press **UVs** > **Pack UV** in UV/Image Editor to start packing
 
 
 

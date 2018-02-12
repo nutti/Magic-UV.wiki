@@ -28,6 +28,7 @@
 * [Smooth UV](#smooth-uv)
 * [Select UV](#select-uv)
 * [Pack UV (Extension)](#pack-uv-extension)
+* [Align UV Cursor](#align-uv-cursor)
 
 
 # Copy/Paste UV
@@ -458,6 +459,23 @@ Align UV cursor (2D Cursor in UV/Image Editor).
 |Texture|Selected texture|
 |UV|Displayed UV (includes non-selected UV)|
 |UV (Selected)|Displayed UV (only selected UV)|
+
+
+# UV Cursor Location
+
+Set and display UV Cursor (2D Cursor in UV/Image Editor) location.
+
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **UV Cursor Location** to show UV Cursor Location menu
+2. UV cursor location is displayed, and you can set the new location as you like 
+
+
+
 
 
 

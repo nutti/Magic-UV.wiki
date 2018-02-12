@@ -24,6 +24,8 @@
 * [Unwrap Constraint](#unwrap-constraint)
 * [Texture Projection](#texture-lock)
 * [UVW](#uvw)
+* [Align UV](#align-uv)
+
 
 # Copy/Paste UV
 
@@ -50,7 +52,8 @@ Copy and paste UV coordinates among same/different object's faces in 3D View.
 
 ## Among faces (in UV/Image Editor)
 
-Copy and paste UV coordinates among same/different object's faces in UV/Image Editor.
+Copy and paste UV coordinates among same/different object's faces in UV/Image Editor. This feature is derived from below add-on.  
+[[AddOn] UV_Tool](https://blenderartists.org/forum/showthread.php?294904-AddOn-UV_Tool)
 
 | | |
 |---|---|
@@ -348,7 +351,7 @@ UVW mapping.
 
 # Align UV
 
-Align UV. This feature is derived from below add-on.
+Align UV. This feature is derived from below add-on.  
 [[AddOn] UV_Tool](https://blenderartists.org/forum/showthread.php?294904-AddOn-UV_Tool)
 
 | | |
@@ -372,6 +375,27 @@ Align UV. This feature is derived from below add-on.
 * If **Vertical** option is enabled, align UVs for vertical direction by using influence of mesh vertex location
 * If **Horizontal** option is enabled, align UVs for horizontal direction by using influence of mesh vertex location
 * For XY-axis alignment, you can change the location (Middle, Right/Bottom, Left/Top) after UV alignment
+
+
+# Smooth UV
+
+Smooth UV. This feature is derived from below add-on.  
+[[AddOn] UV_Tool](https://blenderartists.org/forum/showthread.php?294904-AddOn-UV_Tool)
+
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Mode|**Edit**|
+
+[Usage]
+1. Click check box **Smooth UV** to show Smooth UV menu
+2. Select UVs you want to smooth (The endmost UVs must be selected)
+3. Click **Smooth**
+
+* If **Transmission** option is enabled, smooth UVs which are located on vertical direction of selected UV
+* If **Select** option is enabled, the smoothed UVs are selected
+* **Mesh Influence** option provides the way to change the influence of mesh structure when you apply smoothing
+
 
 
 

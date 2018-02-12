@@ -30,6 +30,7 @@
 * [Pack UV (Extension)](#pack-uv-extension)
 * [Align UV Cursor](#align-uv-cursor)
 * [UV Cursor Location](#uv-cursor-location)
+* [UV Bounding Box](#uv-bounding-box)
 
 
 # Copy/Paste UV
@@ -495,13 +496,21 @@ Transform UV with Bounding Box like a Photoshop/GIMP's Bounding Box.
 * **Boundary** option specify the boundary of the bounding box
 
 
+# UV Inspection
 
+Inspect UV and help you to find which UV is on the abnormal condition.
 
+| | |
+|---|---|
+|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Mode|**Edit**|
 
+[Usage]
+1. Click check box **UV Inspection** to show UV Inspection menu
+2. Click **Display** to enhance the part on which is under specific condition
+3. Click **Update** if you want to update to the latest status
+4. Click **Hide**
 
-
-
-
-
-
-
+* If **Overlapped** option is enabled, the overlapped part is enhanced
+* If **Flipped** option is enabled, the flipped part is enhanced
+* If you specify **Part** in **Mode** option, enhance only to the overlapped part. If you specify **Face**, enhance the overlapped face

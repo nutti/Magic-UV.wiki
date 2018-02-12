@@ -31,6 +31,7 @@
 * [Align UV Cursor](#align-uv-cursor)
 * [UV Cursor Location](#uv-cursor-location)
 * [UV Bounding Box](#uv-bounding-box)
+* [UV Inspection](#uv-inspection)
 
 
 # Copy/Paste UV

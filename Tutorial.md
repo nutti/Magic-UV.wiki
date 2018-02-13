@@ -415,8 +415,7 @@ Select UV under the specific condition.
 
 [Usage]
 1. Click check box **Select UV** to show Select UV menu
-2. Select UVs you want to select (see details below)
-3. Click **Overlapped** or **Flipped** depending on your purpose
+2. Click **Overlapped** or **Flipped** depending on your purpose (see details below)
 
 |Feature|Select target|
 |---|---|

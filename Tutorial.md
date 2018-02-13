@@ -349,7 +349,7 @@ UVW mapping.
 
 [Usage]
 1. Click check box **UVW** to show UVW menu
-2. Select face you want to apply UVW mapping
+2. Select faces you want to apply UVW mapping
 3. Click **Box** if you apply Box mapping, or click **Best Planner** if you apply Best Planner mapping
 
 * If **Assign UV Map** is enabled, assign new UV map when no UV is assigned to the mesh

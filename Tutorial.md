@@ -325,7 +325,7 @@ Project the texture to the mesh while displaying texture image in 3D View.
 [Usage]
 1. Click check box **Texture Projection** to show Texture Projection menu
 2. Select faces whose UV you want to apply Texture Projection
-3. Select the texture to be projected
+3. Select a texture to be projected
 4. Click **Start** to display the texture
 5. Adjust texture size and the mesh location to decide the location of projection
 6. Click **Project** to project texture to UV

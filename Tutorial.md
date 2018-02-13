@@ -332,10 +332,10 @@ Project the texture to the mesh while displaying texture image in 3D View.
 7. Click **Stop**
 
 * **Transparency** option provides a way to change transparency of the displayed texture
-* If **Adjust Window** is enabled, size of the displayed texture is adjusted to the window
+* If **Adjust Window** option is enabled, size of the displayed texture is adjusted to the window
 * **Magnitude** option (only available if Adjust Window is disabled) provides a way to change size of displayed texture
-* If **Texture Aspect Ratio** is enabled, keep the original aspect of the displayed texture 
-* If **Assign UV Map** is enabled, assign new UV map when no UV is assigned to the mesh
+* If **Texture Aspect Ratio** option is enabled, keep the original aspect of the displayed texture 
+* If **Assign UV Map** option is enabled, assign new UV map when no UV is assigned to the mesh
 
 
 # UVW

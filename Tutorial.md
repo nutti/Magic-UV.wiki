@@ -419,8 +419,8 @@ Select UV under the specific condition.
 
 |Feature|Select target|
 |---|---|
-|Overlapped|All overlapped faces|
-|Flipped|All flipped faces|
+|Overlapped|All overlapped UVs|
+|Flipped|All flipped UVs|
 
 
 # Pack UV (Extension)

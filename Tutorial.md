@@ -55,7 +55,7 @@ Copy and paste UV coordinates among same/different object's faces in 3D View.
 * **Selection Sequence** option provides a way to specify the ordering of copied/pasted faces by face selection
 * If **Seams** option is enabled, you can also copy/paste seams
 * **Strategy** option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces
-* You can flip or rotate UV by changing **Flip Copied UV** option or **Rotate Copied UV** option in tool shelf option
+* You can flip or rotate UV by changing **Flip Copied UV** option or **Rotate Copied UV** option in Tool shelf option
 
 ## Among faces (in UV/Image Editor)
 
@@ -151,7 +151,7 @@ Make mirrored UV. This feature is derived from below add-on.
 3. Choose the axis of the mirror direction
 4. Click **Mirror**
 
-* **Error** option in tool shelf option can change the error threshold for mirror
+* **Error** option in Tool shelf option can change the error threshold for mirror
 
 # Move UV
 
@@ -310,7 +310,7 @@ Unwrap UV with an axis fixed. This feature is same as "Unfold Constraints" featu
 3. Enable or disable **U-Constraint** option and **V-constraint** option to fix axis while unwrapping
 4. Click **Unwrap**
 
-* Default Unwrap option is available from tool shelf option
+* Default Unwrap option is available from Tool shelf option
 
 
 # Texture Projection
@@ -353,7 +353,7 @@ UVW mapping.
 3. Click **Box** if you apply Box mapping, or click **Best Planner** if you apply Best Planner mapping
 
 * If **Assign UV Map** is enabled, assign new UV map when no UV is assigned to the mesh
-* From tool shelf option, you can tweak mapping configuration 
+* From Tool shelf option, you can tweak mapping configuration 
 
 
 # Align UV
@@ -440,7 +440,7 @@ Apply island packing and integrate islands which have same shape.
 
 * **Allowable Center Deviation** provides a way to specify the center deviation that regards as the same island
 * **Allowable Size Deviation** provides a way to specify the size deviation that regards as the same island
-* Default Pack Islands option is available from tool shelf option in 3D View
+* Default Pack Islands option is available from Tool shelf option in 3D View
 
 
 # Align UV Cursor

@@ -262,7 +262,7 @@ Set texture coordinate along to the mesh structure.
 5. Click **Set**
 
 * If **Set and Refer** option is enabled, you don't need to click **Refer** after **Set** as long as you refer same face 
-* If **Selection Sequence** option is enabled, you can select multiple faces and apply **Set**. The application order follows the selection sequence
+* If **Selection Sequence** option is enabled, you can select multiple faces and apply **Set** at once. The application order follows the selection sequence
 
 
 # UV Sculpt

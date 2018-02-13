@@ -288,10 +288,10 @@ UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV/Image E
 |Pinch|Pinch UV while you press **Mouse Left Button**|
 
 * If **Show Brush** option is enabled, display the brush's effective range while sculpting
-* **Radius** option provides the way to change the brush radius
-* **Strength** option provides the way to change the effectiveness
+* **Radius** option provides a way to change the brush radius
+* **Strength** option provides a way to change the effectiveness
 * You can change tool from **Tools** option
-* **Method** option (only available on Relax tool) provides the way to change the relax method
+* **Method** option (only available on Relax tool) provides a way to change the relax method
 * If **Invert** option (only available on Pinch tool) is enabled, the direction of pinch will be inverted
 
 
@@ -331,9 +331,9 @@ Project the texture to the mesh while displaying texture image in 3D View.
 6. Click **Project** to project texture to UV
 7. Click **Stop**
 
-* **Transparency** option provides the way to change transparency of the displayed texture
+* **Transparency** option provides a way to change transparency of the displayed texture
 * If **Adjust Window** is enabled, size of the displayed texture is adjusted to the window
-* **Magnitude** option (only available if Adjust Window is disabled) provides the way to change size of displayed texture
+* **Magnitude** option (only available if Adjust Window is disabled) provides a way to change size of displayed texture
 * If **Texture Aspect Ratio** is enabled, keep the original aspect of the displayed texture 
 * If **Assign UV Map** is enabled, assign new UV map when no UV is assigned to the mesh
 
@@ -401,7 +401,7 @@ Smooth UV. This feature is derived from below add-on.
 
 * If **Transmission** option is enabled, smooth UVs which are located on vertical direction of selected UV
 * If **Select** option is enabled, the smoothed UVs are selected
-* **Mesh Influence** option provides the way to change the influence of mesh structure when you apply smoothing
+* **Mesh Influence** option provides a way to change the influence of mesh structure when you apply smoothing
 
 
 # Select UV
@@ -438,8 +438,8 @@ Apply island packing and integrate islands which have same shape.
 2. Select faces whose UV you want to pack
 3. Click **Pack UV**
 
-* **Allowable Center Deviation** provides the way to specify the center deviation that regards as the same island
-* **Allowable Size Deviation** provides the way to specify the size deviation that regards as the same island
+* **Allowable Center Deviation** provides a way to specify the center deviation that regards as the same island
+* **Allowable Size Deviation** provides a way to specify the size deviation that regards as the same island
 * Default Pack Islands option is available from tool shelf option in 3D View
 
 

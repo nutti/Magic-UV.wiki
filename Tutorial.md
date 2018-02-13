@@ -241,7 +241,7 @@ This feature is same as "Preserve UVs" feature on 3dsmax.
 1. Click check box **Texture Lock** to show Texture Lock menu
 2. Select vertices/edges/faces which you want to preserve UV
 3. Click **Start**
-4. Preserve UV even if you transform vertices/edges/faces
+4. Transform vertices/edges/faces while preserving UV
 5. Click **Stop**
 
 

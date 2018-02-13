@@ -261,7 +261,7 @@ Set texture coordinate along to the mesh structure.
 4. Select an adjacent face whose UV you want to set
 5. Click **Set**
 
-* If **Set and Refer** option is enabled, you don't need to click **Refer** after clicking **Set** as long as you refer same face 
+* If **Set and Refer** option is enabled, you don't need to click **Refer** after **Set** as long as you refer same face 
 * If **Selection Sequence** option is enabled, you can select multiple faces and apply **Set**. The application order follows the selection sequence
 
 

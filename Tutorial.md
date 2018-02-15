@@ -73,7 +73,7 @@ Copy and paste UV coordinates among same/different object's faces in UV/Image Ed
 3. Select UVs you want to paste
 4. Click **Paste**
 
-*NOTICE: You must select UVs which consists closed loop (i.e. faces)*
+*NOTICE: You must select UVs which consist closed loop (i.e. faces)*
 
 ## Among objects
 

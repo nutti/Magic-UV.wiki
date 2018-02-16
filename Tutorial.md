@@ -33,6 +33,9 @@
 * [UV Bounding Box](#uv-bounding-box)
 * [UV Inspection](#uv-inspection)
 
+# Tutorial Video
+
+[![](https://img.youtube.com/vi/0Gj0xvt7Jdc/0.jpg)](https://www.youtube.com/watch?v=0Gj0xvt7Jdc)
 
 # Copy/Paste UV
 

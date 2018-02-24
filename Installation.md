@@ -5,6 +5,7 @@
 |Version|Download URL|
 |---|---|
 |*unstable*|[Download](https://github.com/nutti/Magic-UV/archive/develop.zip)|
+|5.1|[Download](https://github.com/nutti/Magic-UV/releases/tag/v5.1)|
 |5.0|[Download](https://github.com/nutti/Magic-UV/releases/tag/v5.0)|
 |4.5|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.5)|
 |4.4|[Download](https://github.com/nutti/Magic-UV/releases/tag/v4.4)|
@@ -31,7 +32,7 @@ Add-on sources are differed depending on the add-on version.
 
 |Version|Sources|
 |---|---|
-|4.0 - 5.0|uv_magic_uv|
+|4.0 - 5.1|uv_magic_uv|
 |2.2 - 3.2|uv_copy_and_paste_uv|
 |1.0 - 2.2|uv_copy_and_paste_uv.py|
 
@@ -52,5 +53,5 @@ Add-on name is different depending on the version.
 
 |Version|Name|
 |---|---|
-|4.0 - 5.0|Magic UV|
+|4.0 - 5.1|Magic UV|
 |1.0 - 3.2|Copy and Paste UV|

@@ -41,7 +41,7 @@
 
 ## Among faces (in 3D View)
 
-Copy and paste UV coordinates among same/different object's faces in 3D View.
+Copy and paste UV coordinates among same/different object's faces in 3D View.  
 Copy/Paste UV sometimes fails to paste UV correctly because of the incorrect UV index. Instead, you can try Transfer UV which you can copy and paste based on the topology.
 
 | | |
@@ -100,8 +100,8 @@ Copy and paste UV coordinates among same topology objects.
 
 # Transfer UV
 
-Copy and paste UV coordinates based on the mesh's topology.
-Transfer UV can solve the Copy/Paste UV issue raised when the meshes don't have same UV indices.However, Transfer UV also can not solve the issue raised when you try the meshes which don't have same topology.
+Copy and paste UV coordinates based on the mesh's topology.  
+Transfer UV can solve the Copy/Paste UV issue raised when the meshes don't have same UV indices. However, Transfer UV also can not solve the issue raised when you try the meshes which don't have same topology.
 
 | | |
 |---|---|

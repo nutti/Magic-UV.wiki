@@ -1,15 +1,16 @@
-# Older Version
+## Older Version
 
 |Version|Link|
 |---|---|
-|5.0|This Page|
+|6.0|This Page|
+|5.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f3d6dfe652cc63fa462d5a99f7e14ab4cd7eb433)|
 |4.5|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/64c9b46571c38ebc58fe46323a90aef0677adf49)|
 |4.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/89625d28e1890786c9cad7e5211283f46db7714b)|
 |4.1|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/16fe94b91fb032607f66562117168f753d79a855)|
 |4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|
 |3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
 
-# Contents
+## Features
 
 * [Copy/Pate UV](#copypaste-uv)
 * [Transfer UV](#transfer-uv)
@@ -33,20 +34,26 @@
 * [UV Bounding Box](#uv-bounding-box)
 * [UV Inspection](#uv-inspection)
 
-# Tutorial Video
+## Tutorial (Video)
 
-[![](https://img.youtube.com/vi/0Gj0xvt7Jdc/0.jpg)](https://www.youtube.com/watch?v=0Gj0xvt7Jdc)
+[![](https://img.youtube.com/vi/BKZX3Xac7X4/0.jpg)](https://www.youtube.com/watch?v=BKZX3Xac7X4)
 
-# Copy/Paste UV
 
-## Among faces (in 3D View)
+## Tutorial (Text)
+
+*Because of the abolish of Tool shelf, all panels of Magic UV are moved to the Sidebar in Blender 2.8. In Blender 2.7x, you can find all panels on the Tool shelf as usual.*
+
+### Copy/Paste UV
+
+#### Among faces (in 3D View)
 
 Copy and paste UV coordinates among same/different object's faces in 3D View.  
 Copy/Paste UV sometimes fails to paste UV correctly because of the incorrect UV index. Instead, you can try Transfer UV which you can copy and paste based on the topology.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **Copy/Paste UV**|
+|Location|**3D View** > **Sidebar** > **Copy/Paste UV**|
+|Location (Built-in Menu)|**3D View** > **U** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
 [Usage]
@@ -56,19 +63,24 @@ Copy/Paste UV sometimes fails to paste UV correctly because of the incorrect UV 
 4. Select faces whose UV you want to paste
 5. Click **Paste** > **(Target UV Map)**
 
-* **Selection Sequence** option provides a way to specify the ordering of copied/pasted faces by face selection
-* If **Seams** option is enabled, you can also copy/paste seams
-* **Strategy** option provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces
-* You can flip or rotate UV by changing **Flip Copied UV** option or **Rotate Copied UV** option in Tool shelf option
+* There are special Target UV Map
+  * **[Default]** : Copy/paste UV maps currently displayed
+  * **[All]** : Copy/Paste all UV maps
+  * **[New]** : Allocate new UV map and paste to it
+* **Selection Sequence** property provides a way to specify the ordering of copied/pasted faces by face selection
+* If **Seams** property is enabled, you can also copy/paste seams
+* **Strategy** property provides a way to decide copy/paste UV repeatedly if a number of copied faces is differs from pasted faces
+* You can flip or rotate UV by changing **Flip Copied UV** property or **Rotate Copied UV** property
 
-## Among faces (in UV/Image Editor)
+#### Among faces (in UV Editor)
 
-Copy and paste UV coordinates among same/different object's faces in UV/Image Editor. This feature is derived from below add-on.  
+Copy and paste UV coordinates among same/different object's faces in UV Editor. This feature is derived from below add-on.  
 [[AddOn] UV_Tool](https://blenderartists.org/forum/showthread.php?294904-AddOn-UV_Tool)
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **Copy/Paste UV**|
+|Location|**UV Editor** > **Sidebar** > **Copy/Paste UV**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
 [Usage]
@@ -79,13 +91,14 @@ Copy and paste UV coordinates among same/different object's faces in UV/Image Ed
 
 *NOTICE: You must select UVs which consist closed loop (i.e. face)*
 
-## Among objects
+#### Among objects
 
 Copy and paste UV coordinates among same topology objects.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **Copy/Paste UV**|
+|Location|**3D View** > **Sidebar** > **Copy/Paste UV**|
+|Location (Built-in Menu)|**3D View** > **Object** > **Copy/Paste UV**|
 |Mode|**Object**|
 
 [Usage]
@@ -94,18 +107,23 @@ Copy and paste UV coordinates among same topology objects.
 3. Select objects whose UV you want to paste
 4. Click **Paste** > **(Target UV Map)**
 
-* If **Seams** option is enabled, you can also copy/paste seams
+* There are special Target UV Map
+  * **[Default]** : Copy/paste UV maps currently displayed
+  * **[All]** : Copy/Paste all UV maps
+  * **[New]** : Allocate new UV map and paste to it
+* If **Seams** property is enabled, you can also copy/paste seams
 * You can paste UV to the multiple objects
 
 
-# Transfer UV
+### Transfer UV
 
 Copy and paste UV coordinates based on the mesh's topology.  
 Transfer UV can solve the Copy/Paste UV issue raised when the meshes don't have same UV indices. However, Transfer UV also can not solve the issue raised when you try the meshes which don't have same topology.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **Copy/Paste UV**|
+|Location|**3D View** > **Sidebar** > **Copy/Paste UV**|
+|Location (Built-in Menu)|**3D View** > **U** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
 [Usage]
@@ -119,36 +137,38 @@ Transfer UV can solve the Copy/Paste UV issue raised when the meshes don't have 
 
 * Transfer UV ignore the hidden faces.
 * You can paste UV to the multiple meshes
-* If **Seams** option is enabled, you can also copy/paste seams
-* If **Invert Normals** option is enabled, you can copy/paste to the mirrored mesh
+* If **Seams** property is enabled, you can also copy/paste seams
+* If **Invert Normals** property is enabled, you can copy/paste to the mirrored mesh
 
 
-# Flip/Rotate UV
+### Flip/Rotate UV
 
 Flip or rotate UV.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
 1. Click check box **Flip/Rotate UV** to show Flip/Rotate UV menu
 2. Select faces whose UV you want to flip or rotate.
-3. Click **Flip/Rotate UV**
-4. Change value **Flip UV** or **Rotate UV** in Tool shelf option
+3. Click **Flip/Rotate**
+4. Change value **Flip UV** or **Rotate UV**
 
-* If **Seams** option is enabled, you can also flip/rotate seams
+* If **Seams** property is enabled, you can also flip/rotate seams
 
 
-# Mirror UV
+### Mirror UV
 
 Make mirrored UV. This feature is derived from below add-on.  
 [Addon: Copy UVs from Mirror](http://blenderaddonlist.blogspot.jp/2015/05/addon-copy-uvs-from-mirror.html)
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -157,13 +177,14 @@ Make mirrored UV. This feature is derived from below add-on.
 3. Choose the axis of the mirror direction
 4. Click **Mirror**
 
-* **Error** option in Tool shelf option can change the error threshold for mirror
+* **Error** property can change the error threshold for mirror
 
-# Move UV
+### Move UV
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
 Move UV with a mouse in 3D View. This feature is derived from below add-on.  
@@ -180,35 +201,79 @@ Move UV with a mouse in 3D View. This feature is derived from below add-on.
 * If you want to cancel moving UV, press **Mouse Right Button**
 
 
-# World Scale UV
+### World Scale UV
 
 Measure and set texel density. This feature is derived from below add-on.  
 [[Addon] World Scale UV](https://blenderartists.org/forum/showthread.php?275652-Addon-World-Scale-UV)
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
+
+
+#### Mode: Manual
 
 [Usage]
 1. Click check box **World Scale UV** to show World Scale UV menu
-2. Select face you want to measure texel density
-3. Click **Measure**
-4. You can see mesh area, UV area and density
-5. Select face you want to apply texel density.
+2. Select mode **Manual**
+3. Change value **Texture Size** referred as virtual texture size
+4. Change value **Density** referred as target texel density
+5. Select face you want to apply texel density
 6. Click **Apply**
 
-* **Mode** option provides a way to change the calculation method of applying texel density
-* **Origin** option changes the UV origin after applying texel density
+* **Origin** property changes the UV origin after applying texel density
+
+#### Mode: Same Density
+
+[Usage]
+1. Click check box **World Scale UV** to show World Scale UV menu
+2. Select mode **Same Density**
+3. Select face you want to measure a texel density
+4. Click **Measure**
+5. You can see the target texel density
+6. Select face you want to apply texel density
+7. Click **Apply**
+
+* **Origin** property changes the UV origin after applying texel density
+
+#### Mode: Scaling Density
+
+[Usage]
+1. Click check box **World Scale UV** to show World Scale UV menu
+2. Select mode **Scaling Density**
+3. Select face you want to measure a texel density
+4. Click **Measure**
+5. You can see the measured texel density
+6. Change value **Scaling Factor** for the scale factor of the texel density
+7. Select face you want to apply texel density
+8. Click **Apply**
+
+* **Origin** property changes the UV origin after applying texel density
+
+#### Mode: Proportional to Mesh
+
+[Usage]
+1. Click check box **World Scale UV** to show World Scale UV menu
+2. Select mode **Proportional to Mesh**
+3. Select face you want to measure a texel density
+4. Click **Measure**
+5. You can see the measured mesh area, UV area and density
+6. Select face you want to apply texel density
+7. Click **Apply**
+
+* **Origin** property changes the UV origin after applying texel density
 
 
-# Preserve UV Aspect
+### Preserve UV Aspect
 
 Change assigned texture with preserving UV aspect.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -217,20 +282,21 @@ Change assigned texture with preserving UV aspect.
 3. Select texture you want to assign
 4. Click **Change Image**
 
-* **Origin** option changes the UV origin after changing texture
+* **Origin** property changes the UV origin after changing texture
 
 
-# Texture Lock
+### Texture Lock
 
 Preserve UV while you edit the mesh.
 This feature is same as "Preserve UVs" feature on 3dsmax.  
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
-## Normal Mode
+#### Normal Mode
 
 [Usage]
 1. Click check box **Texture Lock** to show Texture Lock menu
@@ -239,25 +305,26 @@ This feature is same as "Preserve UVs" feature on 3dsmax.
 4. Transform vertices/edges/faces as you like
 5. Click **Unlock**, you can return to the UV before locking
 
-* If **connect** option is enabled, you can keep UV connection by changing other face's UV. 
+* If **Connect** property is enabled, you can keep UV connection by changing other face's UV.
 
-## Interactive mode
+#### Interactive mode
 
 [Usage]
 1. Click check box **Texture Lock** to show Texture Lock menu
 2. Select vertices/edges/faces which you want to preserve UV
-3. Click **Start**
+3. Click **Lock**
 4. Transform vertices/edges/faces while preserving UV
-5. Click **Stop**
+5. Click **Unlock**
 
 
-# Texture Wrap
+### Texture Wrap
 
 Set texture coordinate along to the mesh structure.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -267,25 +334,26 @@ Set texture coordinate along to the mesh structure.
 4. Select an adjacent face whose UV you want to set
 5. Click **Set**
 
-* If **Set and Refer** option is enabled, you don't need to click **Refer** after **Set** as long as you refer same face 
-* If **Selection Sequence** option is enabled, you can select multiple faces and apply **Set** at once. The application order follows the selection sequence
+* If **Set and Refer** property is enabled, you don't need to click **Refer** after **Set** as long as you refer same face
+* If **Selection Sequence** property is enabled, you can select multiple faces and apply **Set** at once. The application order follows the selection sequence
 
 
-# UV Sculpt
+### UV Sculpt
 
-UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV/Image Editor.
+UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV Editor.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
 1. Click check box **UV Sculpt** to show UV Sculpt menu
 2. Select faces whose UV you want to sculpt
-3. Click **Start**
+3. Click **Enable**
 4. Sculpt UV as you like (See detail each tool's usage)
-5. Click **Stop**
+5. Click **Disable**
 
 | | |
 |---|---|
@@ -293,64 +361,67 @@ UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV/Image E
 |Relax|Relax UV while you press **Mouse Left Button**|
 |Pinch|Pinch UV while you press **Mouse Left Button**|
 
-* If **Show Brush** option is enabled, display the brush's effective range while sculpting
-* **Radius** option provides a way to change the brush radius
-* **Strength** option provides a way to change the effectiveness
-* You can change tool from **Tools** option
-* **Method** option (only available on Relax tool) provides a way to change the relax method
-* If **Invert** option (only available on Pinch tool) is enabled, the direction of pinch will be inverted
+* If **Show Brush** property is enabled, display the brush's effective range while sculpting
+* **Radius** property provides a way to change the brush radius
+* **Strength** property provides a way to change the effectiveness
+* You can change tool from **Tools** property
+* **Method** property (only available on Relax tool) provides a way to change the relax method
+* If **Invert** property (only available on Pinch tool) is enabled, the direction of pinch will be inverted
 
 
-# Unwrap Constraint
+### Unwrap Constraint
 
 Unwrap UV with an axis fixed. This feature is same as "Unfold Constraints" feature on Maya.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Mapping**|
+|Location|**3D View** > **Sidebar** > **UV Mapping**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Mapping**|
 |Mode|**Edit**|
 
 [Usage]
 1. Click check box **Unwrap Constraint** to show Unwrap Constraint menu
 2. Select faces whose UV you want to unwrap
-3. Enable or disable **U-Constraint** option and **V-constraint** option to fix axis while unwrapping
+3. Enable or disable **U-Constraint** property and **V-constraint** property to fix axis while unwrapping
 4. Click **Unwrap**
 
-* Default Unwrap option is available from Tool shelf option
+* Default Unwrap property is also available
 
 
-# Texture Projection
+### Texture Projection
 
 Project the texture to the mesh while displaying texture image in 3D View.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Mapping**|
+|Location|**3D View** > **Sidebar** > **UV Mapping**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Mapping**|
 |Mode|**Edit**|
 
 [Usage]
 1. Click check box **Texture Projection** to show Texture Projection menu
 2. Select faces whose UV you want to apply Texture Projection
 3. Select a texture to be projected
-4. Click **Start** to display the texture
+4. Click **Enable** to display the texture
 5. Adjust texture size and the mesh location to decide the location of projection
 6. Click **Project** to project texture to UV
-7. Click **Stop**
+7. Click **Disable**
 
-* **Transparency** option provides a way to change transparency of the displayed texture
-* If **Adjust Window** option is enabled, size of the displayed texture is adjusted to the window
-* **Magnitude** option (only available if Adjust Window is disabled) provides a way to change size of displayed texture
-* If **Texture Aspect Ratio** option is enabled, keep the original aspect of the displayed texture 
-* If **Assign UV Map** option is enabled, assign new UV map when no UV is assigned to the mesh
+* **Transparency** property provides a way to change transparency of the displayed texture
+* If **Adjust Window** property is enabled, size of the displayed texture is adjusted to the window
+* **Magnitude** property (only available if Adjust Window is disabled) provides a way to change size of displayed texture
+* If **Texture Aspect Ratio** property is enabled, keep the original aspect of the displayed texture
+* If **Assign UV Map** property is enabled, assign new UV map when no UV is assigned to the mesh
 
 
-# UVW
+### UVW
 
 UVW mapping.
 
 | | |
 |---|---|
-|Location|**3D View** > **Tool shelf** > **UV Mapping**|
+|Location|**3D View** > **Sidebar** > **UV Mapping**|
+|Location (Built-in Menu)|**3D View** > **U** > **UV Mapping**|
 |Mode|**Edit**|
 
 [Usage]
@@ -358,18 +429,19 @@ UVW mapping.
 2. Select faces you want to apply UVW mapping
 3. Click **Box** if you apply Box mapping, or click **Best Planner** if you apply Best Planner mapping
 
-* If **Assign UV Map** option is enabled, assign new UV map when no UV is assigned to the mesh
-* From Tool shelf option, you can tweak mapping configuration 
+* If **Assign UV Map** property is enabled, assign new UV map when no UV is assigned to the mesh
+* You can tweak mapping configuration by the property
 
 
-# Align UV
+### Align UV
 
 Align UV. This feature is derived from below add-on.  
 [[AddOn] UV_Tool](https://blenderartists.org/forum/showthread.php?294904-AddOn-UV_Tool)
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -383,21 +455,23 @@ Align UV. This feature is derived from below add-on.
 |Straighten|The endmost UVs|Straight line between begin UV and end UV|
 |XY-axis|The endmost UVs|Straight line along to X or Y axis|
 
-* If **Transmission** option is enabled, align UVs which are located on vertical direction of selected UV
-* If **Select** option is enabled, the aligned UVs are selected
-* If **Vertical** option is enabled, align UVs for vertical direction by using influence of mesh vertex location
-* If **Horizontal** option is enabled, align UVs for horizontal direction by using influence of mesh vertex location
-* For XY-axis alignment, you can change the location (Middle, Right/Bottom, Left/Top) after UV alignment
+* If **Transmission** property is enabled, align UVs with vertical direction
+* If **Select** property is enabled, the aligned UVs will be selected after operation
+* If **Vertical** property is enabled, align UVs to vertical direction with using the influence of mesh vertex location
+* If **Horizontal** property is enabled, align UVs to horizontal direction with using influence of mesh vertex location
+* **Mesh Influence** property provides a way to change the influence of mesh structure
+* In case of XY-axis alignment, you can change the location (Middle, Right/Bottom, Left/Top) after UV alignment
 
 
-# Smooth UV
+### Smooth UV
 
 Smooth UV. This feature is derived from below add-on.  
 [[AddOn] UV_Tool](https://blenderartists.org/forum/showthread.php?294904-AddOn-UV_Tool)
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -405,18 +479,19 @@ Smooth UV. This feature is derived from below add-on.
 2. Select UVs you want to smooth (The endmost UVs must be selected)
 3. Click **Smooth**
 
-* If **Transmission** option is enabled, smooth UVs which are located on vertical direction of selected UV
-* If **Select** option is enabled, the smoothed UVs are selected
-* **Mesh Influence** option provides a way to change the influence of mesh structure when you apply smoothing
+* If **Transmission** property is enabled, smooth UVs which are located on vertical direction of selected UV
+* If **Select** property is enabled, the smoothed UVs are selected
+* **Mesh Influence** property provides a way to change the influence of mesh structure
 
 
-# Select UV
+### Select UV
 
 Select UV under the specific condition.
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -425,17 +500,18 @@ Select UV under the specific condition.
 
 |Feature|Select target|
 |---|---|
-|Overlapped|All overlapped UVs|
-|Flipped|All flipped UVs|
+|Overlapped|Select all overlapped UVs|
+|Flipped|Select all flipped UVs|
 
 
-# Pack UV (Extension)
+### Pack UV (Extension)
 
 Apply island packing and integrate islands which have same shape.
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
 |Mode|**Edit**|
 
 [Usage]
@@ -443,18 +519,19 @@ Apply island packing and integrate islands which have same shape.
 2. Select faces whose UV you want to pack
 3. Click **Pack UV**
 
-* **Allowable Center Deviation** provides a way to specify the center deviation that regards as the same island
-* **Allowable Size Deviation** provides a way to specify the size deviation that regards as the same island
-* Default Pack Islands option is available from Tool shelf option in 3D View
+* **Allowable Center Deviation** property provides a way to specify the center deviation that regards as the same island
+* **Allowable Size Deviation** property provides a way to specify the size deviation that regards as the same island
+* Default Pack Islands property is available
 
 
-# Align UV Cursor
+### Align UV Cursor
 
-Align UV cursor (2D Cursor in UV/Image Editor).
+Align UV cursor (2D Cursor in UV Editor).
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **Editor Enhancement**|
 |Mode|**Edit**|
 
 [Usage]
@@ -469,54 +546,56 @@ Align UV cursor (2D Cursor in UV/Image Editor).
 |UV (Selected)|Displayed UV (only selected UV)|
 
 
-# UV Cursor Location
+### UV Cursor Location
 
-Set and display UV Cursor (2D Cursor in UV/Image Editor) location.
+Set and display UV Cursor (2D Cursor in UV Editor) location.
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
 |Mode|**Edit**|
 
 [Usage]
 1. Click check box **UV Cursor Location** to show UV Cursor Location menu
-2. UV cursor location is displayed, and you can set the new location as you like 
+2. UV cursor location is displayed, and you can set the new location as you like
 
 
-# UV Bounding Box
+### UV Bounding Box
 
 Transform UV with Bounding Box like a Photoshop/GIMP's Bounding Box.
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **Editor Enhancement**|
 |Mode|**Edit**|
 
 [Usage]
 1. Click check box **UV Bounding Box** to show UV Bounding Box menu
-2. Click **Display** to show the bounding box
+2. Click **Show** to show the bounding box
 3. Transform UV with the bounding box as you like (You can transform UV same as Photoshop/Gimp)
 4. Click **Hide**
 
-* If **Uniform Scaling** option is enabled, you can transform uniformly
-* **Boundary** option specify the boundary of the bounding box
+* If **Uniform Scaling** property is enabled, you can transform uniformly
+* **Boundary** property specify the boundary of the bounding box
 
 
-# UV Inspection
+### UV Inspection
 
 Inspect UV and help you to find which UV is on the abnormal condition.
 
 | | |
 |---|---|
-|Location|**UV/Image Editor** > **Tool shelf** > **Editor Enhancement**|
+|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **Editor Enhancement**|
 |Mode|**Edit**|
 
 [Usage]
 1. Click check box **UV Inspection** to show UV Inspection menu
-2. Click **Display** to enhance the part on which is under specific condition
+2. Click **Show** to enhance the part on which is under specific condition
 3. Click **Update** if you want to update to the latest status
 4. Click **Hide**
 
-* If **Overlapped** option is enabled, the overlapped part is enhanced
-* If **Flipped** option is enabled, the flipped part is enhanced
-* If you specify **Part** in **Mode** option, enhance only to the overlapped part. If you specify **Face**, enhance the overlapped face
+* If **Overlapped** property is enabled, the overlapped part/face is enhanced
+* If **Flipped** property is enabled, the flipped part/face is enhanced
+* If you specify **Part** in **Mode** property, enhance only to the overlapped/flipped part. If you specify **Face**, enhance the overlapped/flipped face

@@ -1,18 +1,8 @@
-## Older Version
-
-|Version|Link|
-|---|---|
-|6.0|This Page|
-|5.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f3d6dfe652cc63fa462d5a99f7e14ab4cd7eb433)|
-|4.5|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/64c9b46571c38ebc58fe46323a90aef0677adf49)|
-|4.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/89625d28e1890786c9cad7e5211283f46db7714b)|
-|4.1|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/16fe94b91fb032607f66562117168f753d79a855)|
-|4.0|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/f7d6a7f8a9b71af30cad8597ea677daea72e9aa0)|
-|3.2|[Tutorial](https://github.com/nutti/Magic-UV/wiki/Tutorial/8145a4cea0e6cee5a5702653a25be6eba6ba5c17)|
+# Tutorials
 
 ## Features
 
-* [Copy/Paste UV](#copypaste-uv)
+* [Copy/Pate UV](#copypaste-uv)
 * [Transfer UV](#transfer-uv)
 * [Flip/Rotate UV](#fliprotate-uv)
 * [Mirror UV](#mirror-uv)
@@ -29,6 +19,7 @@
 * [Smooth UV](#smooth-uv)
 * [Select UV](#select-uv)
 * [Pack UV (Extension)](#pack-uv-extension)
+* [Clip UV](#clip-uv)
 * [Align UV Cursor](#align-uv-cursor)
 * [UV Cursor Location](#uv-cursor-location)
 * [UV Bounding Box](#uv-bounding-box)
@@ -52,7 +43,7 @@ Copy/Paste UV sometimes fails to paste UV correctly because of the incorrect UV 
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **Copy/Paste UV**|
+|Location|**3D View** > **Sidebar** > **Edit** > **Copy/Paste UV**|
 |Location (Built-in Menu)|**3D View** > **U** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
@@ -79,9 +70,8 @@ Copy and paste UV coordinates among same/different object's faces in UV Editor. 
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **Copy/Paste UV**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **Copy/Paste UV**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **Copy/Paste UV**|
-|Mode|**Edit**|
 
 [Usage]
 1. Select UVs you want to copy
@@ -97,7 +87,7 @@ Copy and paste UV coordinates among same topology objects.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **Copy/Paste UV**|
+|Location|**3D View** > **Sidebar** > **Edit** > **Copy/Paste UV**|
 |Location (Built-in Menu)|**3D View** > **Object** > **Copy/Paste UV**|
 |Mode|**Object**|
 
@@ -122,7 +112,7 @@ Transfer UV can solve the Copy/Paste UV issue raised when the meshes don't have 
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **Copy/Paste UV**|
+|Location|**3D View** > **Sidebar** > **Edit** > **Copy/Paste UV**|
 |Location (Built-in Menu)|**3D View** > **U** > **Copy/Paste UV**|
 |Mode|**Edit**|
 
@@ -147,7 +137,7 @@ Flip or rotate UV.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -167,7 +157,7 @@ Make mirrored UV. This feature is derived from below add-on.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -183,7 +173,7 @@ Make mirrored UV. This feature is derived from below add-on.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -208,7 +198,7 @@ Measure and set texel density. This feature is derived from below add-on.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -224,6 +214,14 @@ Measure and set texel density. This feature is derived from below add-on.
 6. Click **Apply**
 
 * **Origin** property changes the UV origin after applying texel density
+* **Texture** property is a texture to be used for the size calculation of density
+  * **[Average]**: Average size of textures assigned to the selected object
+  * **[Max]**: Max size of textures assigned to the selected object
+  * **[Min]**: Min size of textures assigned to the selected object
+  * **(Texture Name)**: Size of selected texture
+* **Area Calculation Method** property is a method to calculate mesh area, UV area and density
+* If **Only Selected** property is on, apply only to the selected faces
+
 
 #### Mode: Same Density
 
@@ -237,6 +235,14 @@ Measure and set texel density. This feature is derived from below add-on.
 7. Click **Apply**
 
 * **Origin** property changes the UV origin after applying texel density
+* **Texture** property is a texture to be used for the size calculation of density
+  * **[Average]**: Average size of textures assigned to the selected object
+  * **[Max]**: Max size of textures assigned to the selected object
+  * **[Min]**: Min size of textures assigned to the selected object
+  * **(Texture Name)**: Size of selected texture
+* **Area Calculation Method** property is a method to calculate mesh area, UV area and density
+* If **Only Selected** property is on, measure/apply only to the selected faces
+
 
 #### Mode: Scaling Density
 
@@ -251,6 +257,14 @@ Measure and set texel density. This feature is derived from below add-on.
 8. Click **Apply**
 
 * **Origin** property changes the UV origin after applying texel density
+* **Texture** property is a texture to be used for the size calculation of density
+  * **[Average]**: Average size of textures assigned to the selected object
+  * **[Max]**: Max size of textures assigned to the selected object
+  * **[Min]**: Min size of textures assigned to the selected object
+  * **(Texture Name)**: Size of selected texture
+* **Area Calculation Method** property is a method to calculate mesh area, UV area and density
+* If **Only Selected** property is on, measure/apply only to the selected faces
+
 
 #### Mode: Proportional to Mesh
 
@@ -264,6 +278,13 @@ Measure and set texel density. This feature is derived from below add-on.
 7. Click **Apply**
 
 * **Origin** property changes the UV origin after applying texel density
+* **Texture** property is a texture to be used for the size calculation of density
+  * **[Average]**: Average size of textures assigned to the selected object
+  * **[Max]**: Max size of textures assigned to the selected object
+  * **[Min]**: Min size of textures assigned to the selected object
+  * **(Texture Name)**: Size of selected texture
+* **Area Calculation Method** property is a method to calculate mesh area, UV area and density
+* If **Only Selected** property is on, measure/apply only to the selected faces
 
 
 ### Preserve UV Aspect
@@ -272,7 +293,7 @@ Change assigned texture with preserving UV aspect.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -292,7 +313,7 @@ This feature is same as "Preserve UVs" feature on 3dsmax.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -323,7 +344,7 @@ Set texture coordinate along to the mesh structure.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -344,7 +365,7 @@ UV Sculpt in 3D View. Same features are supported as the UV sculpt in UV Editor.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Manipulation**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Manipulation**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Manipulation**|
 |Mode|**Edit**|
 
@@ -375,7 +396,7 @@ Unwrap UV with an axis fixed. This feature is same as "Unfold Constraints" featu
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Mapping**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Mapping**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Mapping**|
 |Mode|**Edit**|
 
@@ -394,7 +415,7 @@ Project the texture to the mesh while displaying texture image in 3D View.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Mapping**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Mapping**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Mapping**|
 |Mode|**Edit**|
 
@@ -420,7 +441,7 @@ UVW mapping.
 
 | | |
 |---|---|
-|Location|**3D View** > **Sidebar** > **UV Mapping**|
+|Location|**3D View** > **Sidebar** > **Edit** > **UV Mapping**|
 |Location (Built-in Menu)|**3D View** > **U** > **UV Mapping**|
 |Mode|**Edit**|
 
@@ -440,9 +461,8 @@ Align UV. This feature is derived from below add-on.
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **UV Manipulation**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
-|Mode|**Edit**|
 
 [Usage]
 1. Click check box **Align UV** to show Align UV menu
@@ -470,9 +490,8 @@ Smooth UV. This feature is derived from below add-on.
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **UV Manipulation**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
-|Mode|**Edit**|
 
 [Usage]
 1. Click check box **Smooth UV** to show Smooth UV menu
@@ -490,9 +509,8 @@ Select UV under the specific condition.
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **UV Manipulation**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
-|Mode|**Edit**|
 
 [Usage]
 1. Click check box **Select UV** to show Select UV menu
@@ -510,9 +528,8 @@ Apply island packing and integrate islands which have same shape.
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **UV Manipulation**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **UV Manipulation**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
-|Mode|**Edit**|
 
 [Usage]
 1. Click check box **Pack UV (Extension)** to show Pack UV (Extension) menu
@@ -524,15 +541,31 @@ Apply island packing and integrate islands which have same shape.
 * Default Pack Islands property is available
 
 
+### Clip UV
+
+Clip UV coordinate to the specified range.
+
+| | |
+|---|---|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **UV Manipulation**|
+|Location (Built-in Menu)|**UV Editor** > **UVs** > **UV Manipulation**|
+
+[Usage]
+1. Click check box **Clip UV** to show Clip UV menu
+2. Select faces you want to clip UV coordinates
+3. Click **Clip UV**
+
+* **Range** property specifies the clipping range
+
+
 ### Align UV Cursor
 
 Align UV cursor (2D Cursor in UV Editor).
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **Editor Enhancement**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **Editor Enhancement**|
-|Mode|**Edit**|
 
 [Usage]
 1. Click check box **Align UV Cursor** to show Align UV Cursor menu
@@ -552,8 +585,7 @@ Set and display UV Cursor (2D Cursor in UV Editor) location.
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
-|Mode|**Edit**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **Editor Enhancement**|
 
 [Usage]
 1. Click check box **UV Cursor Location** to show UV Cursor Location menu
@@ -566,9 +598,8 @@ Transform UV with Bounding Box like a Photoshop/GIMP's Bounding Box.
 
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **Editor Enhancement**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **Editor Enhancement**|
-|Mode|**Edit**|
 
 [Usage]
 1. Click check box **UV Bounding Box** to show UV Bounding Box menu
@@ -582,13 +613,14 @@ Transform UV with Bounding Box like a Photoshop/GIMP's Bounding Box.
 
 ### UV Inspection
 
-Inspect UV and help you to find which UV is on the abnormal condition.
-
 | | |
 |---|---|
-|Location|**UV Editor** > **Sidebar** > **Editor Enhancement**|
+|Location|**UV Editor** > **Sidebar** > **Magic UV** > **Editor Enhancement**|
 |Location (Built-in Menu)|**UV Editor** > **UVs** > **Editor Enhancement**|
-|Mode|**Edit**|
+
+#### Inspect UV
+
+Inspect UV and help you to find which UV is on the abnormal condition.
 
 [Usage]
 1. Click check box **UV Inspection** to show UV Inspection menu
@@ -599,3 +631,12 @@ Inspect UV and help you to find which UV is on the abnormal condition.
 * If **Overlapped** property is enabled, the overlapped part/face is enhanced
 * If **Flipped** property is enabled, the flipped part/face is enhanced
 * If you specify **Part** in **Mode** property, enhance only to the overlapped/flipped part. If you specify **Face**, enhance the overlapped/flipped face
+
+
+#### Paint UV island
+
+Paint UV island with random color.
+
+[Usage]
+1. Click check box **UV Inspection** to show UV Inspection menu
+2. Click **Paint UV island**

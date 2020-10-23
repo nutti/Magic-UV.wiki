@@ -31,14 +31,37 @@ Features list and Tutorials are available on [Wiki Page](https://github.com/nutt
 
 ## Change Log
 
-See [CHANGELOG.md](https://github.com/nutti/Magic-UV/blob/master/CHANGELOG.md)
+See [CHANGELOG.md](CHANGELOG.md)
 
 
 ## Bug report / Feature request / Disscussions
 
-If you want to report bug, request features or discuss about this add-on, see [ISSUES.md](https://github.com/nutti/Magic-UV/blob/master/ISSUES.md).
+If you want to report bug, request features or discuss about this add-on, see [ISSUES.md](ISSUES.md).
 
 
 ## Contribution
 
-If you want to contribute to this project, see [CONTRIBUTING.md](https://github.com/nutti/Magic-UV/blob/master/CONTRIBUTING.md).
+If you want to contribute to this project, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+
+## Project Authors
+
+
+### Owner
+
+[**@nutti**](https://github.com/nutti)
+
+Indie Game/Application Developer.  
+Especially, I spend most time to improve Blender and Unreal Game Engine via providing the extensions.
+
+Support via [GitHub Sponsors](https://github.com/sponsors/nutti)
+
+* CONTACTS: [Twitter](https://twitter.com/nutti__)
+* WEBSITE: [Japanese Only](https://colorful-pico.net/)
+
+
+### Contributors
+
+* [**@mifth**](https://github.com/mifth)
+* [**@maxRobinot**](https://github.com/maxRobinot)
+* [**@MatthiasThDs**](https://github.com/MatthiasThDs)
